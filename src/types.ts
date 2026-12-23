@@ -7,7 +7,7 @@
 
 /** How a row is bought, which decides its color: a cash pharmacy needs a prescription the buyer already has; an online
  *  clinic writes it; brand and compounded rows are set apart because they are different products, not cheaper ones. */
-export type Tone = "pharmacy" | "clinic" | "brand" | "compounded" | "device";
+export type Tone = "pharmacy" | "clinic" | "brand" | "compounded" | "device" | "plain";
 
 export type Bar = {
   /** The seller, as the page names it. */
