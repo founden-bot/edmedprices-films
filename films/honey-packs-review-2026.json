@@ -32,21 +32,21 @@
           "note": "Both at once",
           "value": 12,
           "display": "12",
-          "tone": "compounded"
+          "tone": "plain"
         },
         {
           "label": "Sildenafil only",
           "note": "The medicine in Viagra",
           "value": 10,
           "display": "10",
-          "tone": "brand"
+          "tone": "plain"
         },
         {
           "label": "Tadalafil only",
           "note": "The medicine in Cialis",
           "value": 10,
           "display": "10",
-          "tone": "brand"
+          "tone": "plain"
         }
       ],
       "narration": "Ten had sildenafil, the medicine in Viagra. Ten had tadalafil, the one in Cialis. And twelve had both at once. None of it was on the label."
@@ -98,8 +98,8 @@
         "tone": "compounded"
       },
       "right": {
-        "value": "$1.99 a dose",
-        "label": "FDA-approved generic tadalafil",
+        "value": "$1.99",
+        "label": "A dose of FDA-approved tadalafil",
         "note": "Wellorithm, prescription included, $179 for 90 doses",
         "tone": "clinic"
       },
