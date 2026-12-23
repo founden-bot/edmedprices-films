@@ -1,0 +1,135 @@
+{
+  "slug": "honey-packs-review-2026",
+  "page": "/drugs/honey-packs",
+  "readOn": "2026-12-23",
+  "stamp": "FDA notices and published studies, read Dec 2026",
+  "shorts": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "scenes": [
+    {
+      "chapter": "What's in a honey pack",
+      "kind": "title",
+      "kicker": "Honey packs review",
+      "title": "What's really in honey packs?",
+      "sub": "What FDA's lab found in 32 of them",
+      "narration": "What's really in a honey pack? FDA has put out warnings about thirty-two honeys sold for sex. Its lab found a hidden ED drug in every one."
+    },
+    {
+      "chapter": "The hidden drugs",
+      "kind": "bars",
+      "heading": "The drug FDA found, not on the label",
+      "caption": "32 honeys named in FDA notices, 2017 to 2026",
+      "unit": "Number of honeys",
+      "bars": [
+        {
+          "label": "Sildenafil and tadalafil",
+          "note": "Both at once",
+          "value": 12,
+          "display": "12",
+          "tone": "compounded"
+        },
+        {
+          "label": "Sildenafil only",
+          "note": "The medicine in Viagra",
+          "value": 10,
+          "display": "10",
+          "tone": "brand"
+        },
+        {
+          "label": "Tadalafil only",
+          "note": "The medicine in Cialis",
+          "value": 10,
+          "display": "10",
+          "tone": "brand"
+        }
+      ],
+      "narration": "Ten had sildenafil, the medicine in Viagra. Ten had tadalafil, the one in Cialis. And twelve had both at once. None of it was on the label."
+    },
+    {
+      "chapter": "How strong they are",
+      "kind": "stat",
+      "heading": "Honey packs seized by French customs",
+      "value": "28 of 38",
+      "label": "packets with tadalafil held more than 20 mg, the most Cialis's label allows at once",
+      "range": "The strongest had about 79 mg. Study in Molecules, 2024",
+      "narration": "A French lab measured packets that customs had seized. Of thirty-eight with tadalafil, twenty-eight held more than twenty milligrams, the most Cialis's label allows at once. The strongest had close to eighty."
+    },
+    {
+      "chapter": "Same name, different drug",
+      "kind": "versus",
+      "heading": "Two honeys, almost the same name",
+      "left": {
+        "value": "Tadalafil",
+        "label": "Royal Honey VIP",
+        "note": "FDA notice, 2022",
+        "tone": "brand"
+      },
+      "right": {
+        "value": "Sildenafil",
+        "label": "Kingdom Honey Royal Honey VIP",
+        "note": "FDA notice, 2022",
+        "tone": "compounded"
+      },
+      "narration": "The name won't tell you which drug you're getting. FDA found tadalafil in Royal Honey V I P, and sildenafil in Kingdom Honey Royal Honey V I P."
+    },
+    {
+      "chapter": "The biggest danger",
+      "kind": "stat",
+      "heading": "Never with nitroglycerin",
+      "value": "Blood pressure",
+      "label": "can drop to a dangerous level when a hidden ED drug meets a nitrate",
+      "range": "FDA: men with diabetes or heart disease often take nitrates",
+      "narration": "The biggest danger is nitroglycerin, or another nitrate for your heart. Together with the hidden drug, your blood pressure can drop to a dangerous level."
+    },
+    {
+      "chapter": "The approved pill",
+      "kind": "versus",
+      "heading": "What you know before you take it",
+      "left": {
+        "value": "Unknown",
+        "label": "Honey pack",
+        "note": "Drug and dose not on the label",
+        "tone": "compounded"
+      },
+      "right": {
+        "value": "$1.99 a dose",
+        "label": "FDA-approved generic tadalafil",
+        "note": "Wellorithm, prescription included, $179 for 90 doses",
+        "tone": "clinic"
+      },
+      "narration": "An FDA-approved generic tells you the drug and the dose. At the online clinic Wellorithm, tadalafil works out to a dollar ninety-nine a dose, with the prescription included."
+    },
+    {
+      "chapter": "All 32 honeys",
+      "kind": "outro",
+      "url": "edmedprices.com/drugs/honey-packs",
+      "lines": [
+        "A prescription is required for every medicine priced here.",
+        "We compare prices. We don't prescribe or sell medicine."
+      ],
+      "narration": "Look up your honey, and see what FDA found in it, at EDmedPrices dot com, slash drugs, slash honey packs."
+    }
+  ],
+  "youtube": {
+    "title": "Honey Packs Review: What FDA's Lab Found Inside 32 of Them (Royal Honey and More)",
+    "shortsTitle": "What's really in honey packs? FDA's lab found this",
+    "description": "FDA has put out notices about 32 honeys sold for sex, Royal Honey, Vital Honey and Etumax VIP Royal Honey among them. Its lab found the medicine in Viagra or Cialis in every one, and none of it was on the label. This is a review of FDA's findings and published studies. We have not taken them.\n\n{chapters}\n\nWhat FDA found: sildenafil and tadalafil together in 12 honeys, sildenafil alone in 10, tadalafil alone in 10 (some also held a painkiller). FDA says its list covers only a small fraction of these products, so a honey that isn't on it isn't cleared.\nHow strong: of 38 seized packets with tadalafil, 28 held more than 20 mg (Molecules, 2024, packets seized by French customs).\nThe danger: with nitroglycerin or another nitrate, the hidden drug can lower blood pressure to dangerous levels (FDA).\nThe approved generic: tadalafil at the online clinic Wellorithm, $179 every 12 weeks for 90 doses, prescription included, read 22 Dec 2026.\n\nEvery honey and what was in it: {link}\n\nPrices change, so check the seller's own page before you buy. A prescription is required for tadalafil and sildenafil. EDmedPrices.com compares prices and published sources: it does not prescribe, sell or recommend a medicine or a dose, so ask a licensed clinician what is right for you. If you took one and have chest pain, call 911.",
+    "tags": [
+      "honey packs",
+      "honey packs review",
+      "royal honey",
+      "royal honey pack review",
+      "honey packs for men",
+      "what is in honey packs",
+      "vital honey",
+      "etumax royal honey",
+      "fda warning"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "rhino-pill-review-2026",
+  "page": "/drugs/rhino-pills",
+  "readOn": "2026-12-23",
+  "stamp": "FDA notices and hospital reports, read Dec 2026",
+  "shorts": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "scenes": [
+    {
+      "chapter": "What's in Rhino pills",
+      "kind": "title",
+      "kicker": "Rhino pill review",
+      "title": "What's really in Rhino pills?",
+      "sub": "What FDA's lab found in 33 of them",
+      "narration": "What's really in a Rhino pill? FDA has put out warnings about thirty-three Rhino products. Its lab found a hidden ED drug in every one."
+    },
+    {
+      "chapter": "The hidden drug",
+      "kind": "bars",
+      "heading": "The drug FDA found, not on the label",
+      "caption": "33 Rhino products named in FDA notices, 2015 to 2026",
+      "unit": "Number of Rhino products",
+      "bars": [
+        {
+          "label": "Sildenafil",
+          "note": "The medicine in Viagra",
+          "value": 26,
+          "display": "26",
+          "tone": "brand"
+        },
+        {
+          "label": "Tadalafil",
+          "note": "The medicine in Cialis",
+          "value": 7,
+          "display": "7",
+          "tone": "compounded"
+        }
+      ],
+      "narration": "Twenty-six had sildenafil, the medicine in Viagra. Seven had tadalafil, the one in Cialis. So yes, they can work. But the label doesn't tell you what you're taking."
+    },
+    {
+      "chapter": "Other store pills",
+      "kind": "stat",
+      "heading": "Not only Rhino",
+      "value": "Green Lumber, Spartan, Magnum XXL",
+      "label": "FDA found hidden ED drugs in these too, and in two ExtenZe samples in 2018",
+      "range": "The ExtenZe samples came from international mail",
+      "narration": "It isn't only Rhino. FDA found hidden ED drugs in Green Lumber, Spartan and Magnum X X L, and in two samples of ExtenZe from international mail in twenty eighteen."
+    },
+    {
+      "chapter": "The dose changes",
+      "kind": "stat",
+      "heading": "Six pills sold as all natural",
+      "value": "Under 1 to 52 mg",
+      "label": "of sildenafil, depending on the batch",
+      "range": "US lab study, 2021. Its summary doesn't name the brands",
+      "narration": "And the dose changes. US researchers tested six male enhancement products sold as all natural. All six had sildenafil in them, from under one milligram to fifty-two, depending on the batch."
+    },
+    {
+      "chapter": "What doctors have seen",
+      "kind": "stat",
+      "heading": "After Rhino 7 Platinum 3000",
+      "value": "48 hours",
+      "label": "A 25-year-old's erection wouldn't go down. He needed surgery.",
+      "range": "Stanford urologists, 2018. One man's case",
+      "narration": "Doctors at Stanford treated a twenty-five-year-old who took Rhino seven Platinum three thousand. His erection lasted forty-eight hours, and he needed surgery."
+    },
+    {
+      "chapter": "The price",
+      "kind": "versus",
+      "heading": "What each one costs",
+      "left": {
+        "value": "$8 a pill",
+        "label": "Rhino at gas stations",
+        "note": "As one man told a Michigan hospital, 2020",
+        "tone": "compounded"
+      },
+      "right": {
+        "value": "$2.27 a dose",
+        "label": "FDA-approved generic Viagra",
+        "note": "Affinity Direct, prescription included, $136 for 60",
+        "tone": "clinic"
+      },
+      "narration": "One man told his hospital he paid eight dollars a pill at gas stations. FDA-approved generic Viagra works out to two twenty-seven a dose at the online clinic Affinity Direct, with the prescription included."
+    },
+    {
+      "chapter": "Look up your pill",
+      "kind": "outro",
+      "url": "edmedprices.com/drugs/rhino-pills",
+      "lines": [
+        "A prescription is required for every medicine priced here.",
+        "We compare prices. We don't prescribe or sell medicine."
+      ],
+      "narration": "Look up your pill, and see what FDA found in it, at EDmedPrices dot com, slash drugs, slash Rhino pills."
+    }
+  ],
+  "youtube": {
+    "title": "Rhino Pill Review: What FDA's Lab Found Inside 33 Rhino Pills (Rhino 69, Rhino 7, ExtenZe)",
+    "shortsTitle": "What's really in Rhino pills? FDA's lab found this",
+    "description": "FDA has put out notices about 33 Rhino products, Rhino 69 and Rhino 7 among them. Its lab found the medicine in Viagra or Cialis in every one, and the label left it out. This is a review of FDA's findings and hospital reports. We have not taken them.\n\n{chapters}\n\nWhat FDA found: sildenafil in 26 Rhino products and tadalafil in 7. FDA says its list covers only a small fraction of these products, so a pill that isn't on it isn't cleared.\nOther store pills: hidden ED drugs in Green Lumber, Spartan, Magnum XXL 9800 and more. ExtenZe: two samples from international mail in 2018; we found no newer FDA notice about it.\nThe dose: six male enhancement products sold as all natural held from 0.45 to 51.85 mg of sildenafil depending on the batch (Journal of Integrative Medicine, 2021).\nHospital report: a 48-hour erection after Rhino 7 Platinum 3000 (International Journal of Impotence Research, 2018). It is one man's case.\nThe approved generic: sildenafil at the online clinic Affinity Direct, $136 every 6 months for 60 tablets of 100 mg, prescription included, read 17 Dec 2026.\n\nEvery Rhino and what was in it: {link}\n\nPrices change, so check the seller's own page before you buy. A prescription is required for sildenafil and tadalafil. EDmedPrices.com compares prices and published sources: it does not prescribe, sell or recommend a medicine or a dose, so ask a licensed clinician what is right for you. If you took one and have chest pain, call 911.",
+    "tags": [
+      "rhino pills",
+      "rhino pill review",
+      "rhino 69 pill review",
+      "rhino 7 pill review",
+      "gas station pills",
+      "what is in rhino pills",
+      "extenze review",
+      "green lumber",
+      "fda warning"
+    ]
+  }
+}

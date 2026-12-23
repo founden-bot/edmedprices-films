@@ -1,0 +1,40 @@
+{
+  "voiceModel": "aura-2-orpheus-en",
+  "scenes": [
+    {
+      "file": "films/honey-packs-review-2026/scene-0-d94a89acb797.mp3",
+      "seconds": 9.336,
+      "text": "What's really in a honey pack? FDA has put out warnings about thirty-two honeys sold for sex. Its lab found a hidden ED drug in every one."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-1-f1af07394db5.mp3",
+      "seconds": 10.128,
+      "text": "Ten had sildenafil, the medicine in Viagra. Ten had tadalafil, the one in Cialis. And twelve had both at once. None of it was on the label."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-2-a00b2c3f704f.mp3",
+      "seconds": 13.224,
+      "text": "A French lab measured packets that customs had seized. Of thirty-eight with tadalafil, twenty-eight held more than twenty milligrams, the most Cialis's label allows at once. The strongest had close to eighty."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-3-984571b3a786.mp3",
+      "seconds": 10.968,
+      "text": "The name won't tell you which drug you're getting. FDA found tadalafil in Royal Honey V I P, and sildenafil in Kingdom Honey Royal Honey V I P."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-4-4c1dcc4ace39.mp3",
+      "seconds": 8.904,
+      "text": "The biggest danger is nitroglycerin, or another nitrate for your heart. Together with the hidden drug, your blood pressure can drop to a dangerous level."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-5-9c9c873e840e.mp3",
+      "seconds": 11.064,
+      "text": "An FDA-approved generic tells you the drug and the dose. At the online clinic Wellorithm, tadalafil works out to a dollar ninety-nine a dose, with the prescription included."
+    },
+    {
+      "file": "films/honey-packs-review-2026/scene-6-418c72acd11c.mp3",
+      "seconds": 7.704,
+      "text": "Look up your honey, and see what FDA found in it, at EDmedPrices dot com, slash drugs, slash honey packs."
+    }
+  ]
+}
