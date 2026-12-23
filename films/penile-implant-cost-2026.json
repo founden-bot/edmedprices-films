@@ -3,7 +3,13 @@
   "page": "/prices/penile-implant",
   "readOn": "2026-12-23",
   "stamp": "Posted prices and plan rules, read Dec 2026",
-  "shorts": [0, 1, 2, 3, 6],
+  "shorts": [
+    0,
+    1,
+    2,
+    3,
+    6
+  ],
   "scenes": [
     {
       "chapter": "What an implant costs",
@@ -20,11 +26,41 @@
       "caption": "Inflatable implant with the surgeon, anesthesia and hospital included",
       "unit": "Cash price",
       "bars": [
-        { "label": "Tennessee", "note": "Tennova, Jefferson City", "value": 22793, "display": "$22,793", "tone": "plain" },
-        { "label": "Oklahoma", "note": "Memorial Health, Lawton", "value": 25035, "display": "$25,035", "tone": "plain" },
-        { "label": "Texas", "note": "DeTar Urology, Victoria", "value": 25280, "display": "$25,280", "tone": "plain" },
-        { "label": "Georgia", "note": "East Georgia Regional, Statesboro", "value": 29084, "display": "$29,084", "tone": "plain" },
-        { "label": "Virginia", "note": "Augusta Health, Fishersville", "value": 40728, "display": "$40,728", "tone": "plain" }
+        {
+          "label": "Tennessee",
+          "note": "Tennova, Jefferson City",
+          "value": 22793,
+          "display": "$22,793",
+          "tone": "plain"
+        },
+        {
+          "label": "Oklahoma",
+          "note": "Memorial Health, Lawton",
+          "value": 25035,
+          "display": "$25,035",
+          "tone": "plain"
+        },
+        {
+          "label": "Texas",
+          "note": "DeTar Urology, Victoria",
+          "value": 25280,
+          "display": "$25,280",
+          "tone": "plain"
+        },
+        {
+          "label": "Georgia",
+          "note": "East Georgia Regional, Statesboro",
+          "value": 29084,
+          "display": "$29,084",
+          "tone": "plain"
+        },
+        {
+          "label": "Virginia",
+          "note": "Augusta Health, Fishersville",
+          "value": 40728,
+          "display": "$40,728",
+          "tone": "plain"
+        }
       ],
       "narration": "Paying cash, an inflatable implant is about twenty-three thousand dollars at a hospital in Tennessee, and about forty-one thousand at one in Virginia. Surgeon, anesthesia and hospital included."
     },
@@ -32,8 +68,18 @@
       "chapter": "With Medicare",
       "kind": "versus",
       "heading": "What a Medicare patient pays, on average",
-      "left": { "value": "$1,881", "label": "At a hospital", "note": "Original Medicare, 2026", "tone": "clinic" },
-      "right": { "value": "$3,748", "label": "At a surgery center", "note": "No cap on your 20% share", "tone": "compounded" },
+      "left": {
+        "value": "$1,881",
+        "label": "At a hospital",
+        "note": "Original Medicare, 2026",
+        "tone": "clinic"
+      },
+      "right": {
+        "value": "$3,748",
+        "label": "At a surgery center",
+        "note": "No cap on your 20% share",
+        "tone": "compounded"
+      },
       "narration": "Medicare can cover an implant when a doctor finds you need it. The average patient pays about nineteen hundred dollars at a hospital, or thirty-seven hundred at a surgery center."
     },
     {
@@ -61,9 +107,27 @@
       "caption": "12 studies. Several authors worked for a company that makes them",
       "unit": "Share still working",
       "bars": [
-        { "label": "After 5 years", "note": "", "value": 87, "display": "87%", "tone": "plain" },
-        { "label": "After 10 years", "note": "", "value": 77, "display": "77%", "tone": "plain" },
-        { "label": "After 20 years", "note": "", "value": 53, "display": "53%", "tone": "plain" }
+        {
+          "label": "After 5 years",
+          "note": "",
+          "value": 87,
+          "display": "87%",
+          "tone": "plain"
+        },
+        {
+          "label": "After 10 years",
+          "note": "",
+          "value": 77,
+          "display": "77%",
+          "tone": "plain"
+        },
+        {
+          "label": "After 20 years",
+          "note": "",
+          "value": 53,
+          "display": "53%",
+          "tone": "plain"
+        }
       ],
       "narration": "Implants wear out. Across twelve studies, eighty-seven percent still worked after five years, and about half after twenty. Replacing one means a new operation, and a new bill."
     },
@@ -71,8 +135,8 @@
       "chapter": "Before you decide",
       "kind": "stat",
       "heading": "Before you decide",
-      "value": "It can't be undone",
-      "label": "Surgery can end natural erections for good",
+      "value": "It may be for good",
+      "label": "Surgery can end natural erections, and taking the implant out may not bring them back",
       "range": "Pills, a pump or injections cost far less to try first",
       "narration": "The surgery can end natural erections for good. So ask a urologist whether a pill, a pump or injections could still work for you. They cost far less."
     },
@@ -80,7 +144,10 @@
       "chapter": "Every price and source",
       "kind": "outro",
       "url": "edmedprices.com/prices/penile-implant",
-      "lines": ["A urologist decides whether surgery is right for you.", "We compare prices and sources. We don't give medical advice."],
+      "lines": [
+        "A urologist decides whether surgery is right for you.",
+        "We compare prices and sources. We don't give medical advice."
+      ],
       "narration": "Every posted price, each insurer's rule, and surgeons in your state are at EDmedPrices dot com."
     }
   ],
@@ -88,6 +155,15 @@
     "title": "Penile Implant Cost: Cash Prices Hospitals Post, Medicare and Insurance",
     "shortsTitle": "Penile implant cost: cash, Medicare and insurance",
     "description": "What a penile implant costs in the US, by who pays: the cash prices hospitals post, what a Medicare patient pays on average, and what insurers ask for before they approve one. A study's result isn't a promise for you, and a urologist decides whether surgery is right for you.\n\n{chapters}\n\nCash: $22,793 to $40,728 for an inflatable implant with the surgeon, anesthesia and hospital included, at 19 places in 10 states that post a price (read December 2026). Bendable rods cost less: $14,976 to $27,152. The first visit to the urologist is separate.\nMedicare: the average patient pays $1,881 at a hospital's outpatient department or $3,748 at a surgery center in 2026 (Medicare's procedure price tool, Original Medicare). Other doctors can cost extra.\nEmployer plans: 63% of men were covered in a 2023 study, and for 34% the employer had left it out. Some of its authors worked for a company that makes implants.\nHow long it lasts: 87% still working at 5 years, 77% at 10 and 53% at 20, across 12 studies. Several authors worked for a company that makes implants.\nBefore you decide: the surgery can end natural erections for good.\n\nEvery posted price by state, each insurer's rule, and surgeons in your state: {link}\n\nEDmedPrices.com compares prices and published sources: it does not prescribe, sell or recommend a treatment.",
-    "tags": ["penile implant cost", "penile implant surgery cost", "penile implant cost with medicare", "penile prosthesis cost", "inflatable penile implant", "does insurance cover penile implants", "penile implant price", "ed after prostate surgery"]
+    "tags": [
+      "penile implant cost",
+      "penile implant surgery cost",
+      "penile implant cost with medicare",
+      "penile prosthesis cost",
+      "inflatable penile implant",
+      "does insurance cover penile implants",
+      "penile implant price",
+      "ed after prostate surgery"
+    ]
   }
 }
