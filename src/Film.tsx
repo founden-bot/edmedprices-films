@@ -35,6 +35,7 @@ const C = {
 
 const TONE: Record<Tone, { bar: string; label: string }> = {
   pharmacy: { bar: C.ink, label: "Cash pharmacy, bring a prescription" },
+  device: { bar: C.ink, label: "No prescription needed" },
   clinic: { bar: C.blue, label: "Online clinic, prescription included" },
   brand: { bar: C.accent, label: "Brand name" },
   compounded: { bar: "#71717A", label: "Compounded" },
