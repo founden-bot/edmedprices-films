@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Rendered films, proof frames and thumbnails: kept in the company's files (folder 'youtube'), never in the code.
+out

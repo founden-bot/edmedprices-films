@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EDmedPrices.com">
+  <!-- The flexed arm. Forearm and fist are straight edges only (a leaning outer edge, a squared notch under the
+       knuckles, a vertical inner edge and a short step into the elbow crease); the bicep and the underside are three
+       cubic curves whose handles meet collinear, so the outline has no kink. Centred on its measured bounds, 40 units. -->
+  <rect width="64" height="64" rx="15" fill="#1769E8" fill-opacity="0.1"/>
+  <path fill="#1769E8" d="M12 46.23L20.52 12.13L32.33 14.1L30.36 21.31L26.21 21.31L26.21 36.83L28.39 36.83C31.67 30.49 39.32 26.99 45.44 28.74C53.22 30.96 54.62 44.04 46.75 48.85C40.78 52.5 24.24 54.1 12 46.23Z"/>
+</svg>

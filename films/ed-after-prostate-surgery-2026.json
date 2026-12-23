@@ -1,0 +1,96 @@
+{
+  "slug": "ed-after-prostate-surgery-2026",
+  "page": "/conditions/ed-after-prostate-surgery",
+  "readOn": "2026-12-23",
+  "stamp": "American Cancer Society, FDA labels and published studies, read Dec 2026",
+  "shorts": [0, 3, 4, 5, 7],
+  "scenes": [
+    {
+      "chapter": "When pills do little",
+      "kind": "title",
+      "kicker": "ED after prostate surgery",
+      "title": "When pills don't work, what else did?",
+      "sub": "What studies of men after a prostatectomy found, and what it costs",
+      "narration": "After prostate surgery, erection pills often do little at first. Here is what else helped men in studies, and when to see your own doctor first."
+    },
+    {
+      "chapter": "How long nerves take to heal",
+      "kind": "stat",
+      "heading": "How long the nerves can take to heal",
+      "value": "Up to 2 years",
+      "label": "A pill that failed in the first months may help more at 18 to 24 months",
+      "range": "Source: American Cancer Society",
+      "narration": "The nerves behind an erection can take up to two years to heal. So a pill that failed in the first months may help more later, the American Cancer Society says."
+    },
+    {
+      "chapter": "Pills after surgery",
+      "kind": "versus",
+      "heading": "Tries at sex that worked, nerves spared on both sides",
+      "left": { "value": "41%", "label": "Cialis 20 mg", "note": "From the trial in its FDA label", "tone": "brand" },
+      "right": { "value": "19%", "label": "Dummy pill", "note": "The same trial", "tone": "compounded" },
+      "narration": "In Cialis's own trial, men whose nerves were spared on both sides had successful sex on forty-one percent of tries. On a dummy pill, it was nineteen percent."
+    },
+    {
+      "chapter": "A vacuum pump",
+      "kind": "stat",
+      "heading": "A vacuum pump, used daily",
+      "value": "80% had sex with it",
+      "label": "60 of 74 men, starting about 4 weeks after surgery",
+      "range": "14 of the 74 stopped using it",
+      "narration": "A vacuum pump needs no prescription. In one study, seventy-four men used one daily after surgery. Eighty percent had sex with it, and fourteen of them stopped using it."
+    },
+    {
+      "chapter": "Injections",
+      "kind": "stat",
+      "heading": "Trimix injections, after pills failed",
+      "value": "85% satisfactory",
+      "label": "29 of 34 men in a small study, all with their nerves spared",
+      "range": "Trimix is compounded, not FDA-approved",
+      "narration": "Injections are for men pills haven't helped. In a small study of thirty-four such men, eighty-five percent said their erections were satisfactory on trimix. It's compounded, not FDA-approved, and the first shot belongs in a doctor's office."
+    },
+    {
+      "chapter": "An implant",
+      "kind": "stat",
+      "heading": "An implant, placed by a urologist",
+      "value": "86% satisfied",
+      "label": "In a study of 90 implants after prostate surgery",
+      "range": "It can end natural erections for good",
+      "narration": "An implant is surgery, and it can end natural erections for good, so it comes last. In a study of ninety implants after prostate surgery, eighty-six percent of men were satisfied."
+    },
+    {
+      "chapter": "What each costs",
+      "kind": "bars",
+      "heading": "What each costs without insurance",
+      "caption": "As each seller's own page listed it",
+      "unit": "Cash price",
+      "bars": [
+        { "label": "Generic Cialis", "note": "10 doses at Affinity Direct, on auto-refill", "value": 42.5, "display": "$42.50", "tone": "clinic" },
+        { "label": "Trimix injections", "note": "Lowest monthly price we found", "value": 53, "display": "$53", "tone": "compounded" },
+        { "label": "Vacuum pump", "note": "A hand pump, paid once", "value": 95, "display": "$95", "tone": "pharmacy" }
+      ],
+      "narration": "Without insurance, ten doses of generic Cialis are forty-two fifty at Affinity Direct, prescription included. Trimix starts at about fifty-three dollars a month. A hand pump is ninety-five dollars, once."
+    },
+    {
+      "chapter": "See your own doctor first",
+      "kind": "stat",
+      "heading": "See your own doctor first",
+      "value": "Never with nitrates",
+      "label": "Nitroglycerin and an ED pill can drop your blood pressure to a dangerous level",
+      "range": "An erection over 4 hours is an emergency",
+      "narration": "See your own doctor first if you're still being treated for cancer, have heart trouble, or take other medicines. ED pills can't be taken with nitrates. And an erection that lasts more than four hours is an emergency."
+    },
+    {
+      "chapter": "Every source, and your state",
+      "kind": "outro",
+      "url": "edmedprices.com/conditions/ed-after-prostate-surgery",
+      "lines": ["Prescription medicine needs a prescription.", "We compare prices and sources. We don't give medical advice."],
+      "narration": "Every study, every price, and the clinics that treat this in your state are at EDmedPrices dot com."
+    }
+  ],
+  "youtube": {
+    "title": "ED After Prostate Surgery: What Helped Men When Pills Didn't, and What It Costs",
+    "shortsTitle": "ED after prostate surgery: what helped when pills didn't",
+    "description": "What published studies, FDA labels and the American Cancer Society say about erections after a prostatectomy: pills, a vacuum pump, injections and an implant, with cash prices. A study's result isn't a promise for you, and your own doctor or cancer team decides what is safe.\n\n{chapters}\n\nHealing: the nerves can take up to 2 years, and pills might help more 18 to 24 months after surgery (American Cancer Society).\nPills: sex worked on 41% of tries with Cialis 20 mg and 19% with a dummy pill, in men whose nerves were spared on both sides (Cialis's FDA label). That is a share of tries, not of men.\nVacuum pump: 60 of 74 men who used one daily had sex with it, and 14 of the 74 stopped using it.\nTrimix injections: 29 of 34 men pills hadn't helped, all with their nerves spared, reported satisfactory erections. Trimix is compounded, not FDA-approved.\nImplant: 86% of men satisfied in a study of 90 implants after prostate surgery. It can end natural erections for good.\nCash prices read December 2026: 10 doses of generic Cialis $42.50 at Affinity Direct (on auto-refill, prescription included), a hand pump $95 once, trimix from about $53 a month.\n\nThe studies by name, prices, and clinics and urologists in every state: {link}\n\nSee your doctor first if you take nitrates or riociguat, have heart trouble, or are still being treated for cancer. Get emergency care for an erection that lasts more than 4 hours or for chest pain during sex. A prescription is required for the pills and injections shown. EDmedPrices.com compares prices and published sources: it does not prescribe, sell or recommend a treatment.",
+    "tags": ["ed after prostate surgery", "erectile dysfunction after prostate surgery", "ed after prostatectomy", "erection after prostate removal", "penile rehabilitation after prostate surgery", "sex after prostatectomy", "vacuum pump after prostatectomy", "trimix injection for ed"]
+  }
+}

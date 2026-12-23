@@ -1,0 +1,87 @@
+{
+  "slug": "ed-with-diabetes-2026",
+  "page": "/conditions/ed-with-diabetes",
+  "readOn": "2026-12-23",
+  "stamp": "FDA labels, NIH and published studies, read Dec 2026",
+  "shorts": [0, 2, 3, 4, 6],
+  "scenes": [
+    {
+      "chapter": "ED with diabetes",
+      "kind": "title",
+      "kicker": "ED with diabetes",
+      "title": "Which pills work, and what comes next?",
+      "sub": "From FDA labels, the NIH and studies of men with diabetes",
+      "narration": "Erection pills work less often for men with diabetes. Here is how each one did in trials, and what helped when a pill wasn't enough."
+    },
+    {
+      "chapter": "How common it is",
+      "kind": "stat",
+      "heading": "Men with diabetes who get ED",
+      "value": "More than half",
+      "label": "And often 10 to 15 years earlier than other men",
+      "range": "Source: National Institutes of Health",
+      "narration": "If this is you, you're not alone. More than half of men with diabetes get erectile dysfunction, often ten to fifteen years earlier than other men, the National Institutes of Health says."
+    },
+    {
+      "chapter": "How each pill did",
+      "kind": "bars",
+      "heading": "Tries at sex that worked, men with diabetes",
+      "caption": "Each pill's own trial, so this doesn't rank them. Dummy pills: 12% to 23%",
+      "unit": "Share of tries",
+      "bars": [
+        { "label": "Vardenafil 20 mg", "note": "Dummy pill 23%", "value": 54, "display": "54%", "tone": "brand" },
+        { "label": "Viagra, up to 100 mg", "note": "Dummy pill 12%", "value": 48, "display": "48%", "tone": "brand" },
+        { "label": "Cialis 20 mg", "note": "Dummy pill 20%", "value": 42, "display": "42%", "tone": "brand" },
+        { "label": "Stendra 200 mg", "note": "Dummy pill 21%", "value": 40, "display": "40%", "tone": "brand" }
+      ],
+      "narration": "In each pill's own trial in men with diabetes, sex worked on about forty to fifty-four percent of tries. On a dummy pill, twelve to twenty-three. They were separate trials, so they don't show which pill is best."
+    },
+    {
+      "chapter": "Adding a vacuum pump",
+      "kind": "versus",
+      "heading": "Success rate for sex after 3 months, sildenafil alone wasn't enough",
+      "left": { "value": "70%", "label": "Pump and pill together", "note": "Sildenafil 100 mg", "tone": "clinic" },
+      "right": { "value": "47%", "label": "Pump alone", "note": "66 men in all, type 2 diabetes", "tone": "compounded" },
+      "narration": "When sildenafil alone wasn't enough, sixty-six men with type two diabetes tried a vacuum pump. After three months, the success rate for sex was seventy percent with the pump and the pill together, and forty-seven with the pump alone."
+    },
+    {
+      "chapter": "Injections",
+      "kind": "stat",
+      "heading": "Alprostadil injections",
+      "value": "83% used it at home",
+      "label": "Of 336 men with diabetes. 94% first found a working dose at the clinic",
+      "range": "24% had some pain. The study had no comparison group",
+      "narration": "Injections of alprostadil, the medicine in Caverject, were studied in three hundred thirty-six men with diabetes. Ninety-four percent found a working dose at the clinic, and eighty-three percent went on to use it at home. About a quarter had some pain."
+    },
+    {
+      "chapter": "An implant and blood sugar",
+      "kind": "versus",
+      "heading": "Infection after an implant, by average A1c",
+      "left": { "value": "9.1%", "label": "A1c of 8% or more", "note": "Studies with that average", "tone": "compounded" },
+      "right": { "value": "3.8%", "label": "The other studies", "note": "11 studies of men with diabetes", "tone": "clinic" },
+      "narration": "An implant is surgery, and blood sugar matters. Infections were more than twice as common in studies where the average A one C was eight percent or more. Ask the surgeon what number they want to see first."
+    },
+    {
+      "chapter": "See your own doctor first",
+      "kind": "stat",
+      "heading": "New or getting worse?",
+      "value": "See your doctor",
+      "label": "ED can be a sign of heart trouble, or that your diabetes needs different care",
+      "range": "Never take an ED pill with nitrates such as nitroglycerin",
+      "narration": "If your ED is new or getting worse, see your own doctor. It can be a sign of heart trouble, or that your diabetes needs different care. And never take an ED pill with nitrates, such as nitroglycerin."
+    },
+    {
+      "chapter": "Every source and price",
+      "kind": "outro",
+      "url": "edmedprices.com/conditions/ed-with-diabetes",
+      "lines": ["Prescription medicine needs a prescription.", "We compare prices and sources. We don't give medical advice."],
+      "narration": "Every study, what each option costs, and who treats it in your state are at EDmedPrices dot com."
+    }
+  ],
+  "youtube": {
+    "title": "ED With Diabetes: How Each Pill Did in Trials, and What Helped When Pills Didn't",
+    "shortsTitle": "ED with diabetes: how each pill did, and what helped next",
+    "description": "How often Viagra, Cialis, vardenafil and Stendra worked in men with diabetes, and what studies found for a vacuum pump, injections and an implant. A study's result isn't a promise for you, and your own doctor decides what is safe.\n\n{chapters}\n\nHow common: more than half of men with diabetes get ED, often 10 to 15 years earlier than other men (National Institutes of Health).\nPills, share of tries at sex that worked, each pill's own trial in men with diabetes: vardenafil 20 mg 54% (dummy pill 23%), Viagra up to 100 mg 48% (12%), Cialis 20 mg 42% (20%), Stendra 200 mg 40% (21%). Separate trials, so they don't rank the pills. A share of tries, not of men.\nPump: in 66 men with type 2 diabetes for whom sildenafil 100 mg wasn't enough, the success rate for sex after 3 months was 70% with pump and pill, 47% with the pump alone.\nInjections of alprostadil: 94% of 336 men found a working dose at the clinic, 83% went on to use it at home, 24% had some pain. No comparison group.\nImplant: infections 9.1% in studies with an average A1c of 8% or more, 3.8% in the others.\n\nThe studies by name, prices, and clinics and urologists in every state: {link}\n\nSee your doctor first if ED is new or getting worse, or if you take nitrates or riociguat or have heart trouble. Get emergency care for an erection that lasts more than 4 hours or for chest pain during sex. A prescription is required for the pills and injections shown. EDmedPrices.com compares prices and published sources: it does not prescribe, sell or recommend a treatment.",
+    "tags": ["ed with diabetes", "diabetes and erectile dysfunction", "ed and diabetes type 2", "erectile dysfunction treatment due to diabetes", "viagra and diabetes", "cialis diabetes", "best ed medication for diabetics", "diabetes ed treatment"]
+  }
+}
