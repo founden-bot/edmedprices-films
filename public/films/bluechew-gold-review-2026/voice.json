@@ -1,0 +1,40 @@
+{
+  "voiceModel": "aura-2-orpheus-en",
+  "scenes": [
+    {
+      "file": "films/bluechew-gold-review-2026/scene-0-ca2d851ac8e2.mp3",
+      "seconds": 7.896,
+      "text": "BlueChew Gold puts four ingredients in one tablet. Here is what the trials show for each of them, and what a dose costs."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-1-90a94d2dc4ea.mp3",
+      "seconds": 14.568,
+      "text": "BlueChew Gold's Base strength holds seventy milligrams of sildenafil, eighteen of tadalafil, two of apomorphine, and a hundred sixty units of oxytocin. It's compounded, so the FDA has not approved the tablet itself."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-2-146e3a401832.mp3",
+      "seconds": 14.736,
+      "text": "Sildenafil and tadalafil, the medicines in Viagra and Cialis, are each approved for erectile dysfunction. Taking them together is another matter. Viagra's own label doesn't recommend it, because the pair may lower blood pressure further."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-3-0c4b45de5aca.mp3",
+      "seconds": 14.136,
+      "text": "Apomorphine works on dopamine in the brain, and it beat a placebo in trials. But when thirty-four men tried both medicines, eighty-five percent of attempts worked on sildenafil, and forty-four percent on apomorphine."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-4-ca358c0b7691.mp3",
+      "seconds": 12.264,
+      "text": "And oxytocin? We found no trial of it, taken by mouth, for erectile dysfunction. As a nasal spray, it didn't change sexual behavior scores in ten healthy men. We found no trial of the four together either."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-5-d0ba7f9484ba.mp3",
+      "seconds": 14.664,
+      "text": "Gold Base costs from seven thirty a dose, on the largest plan, to thirteen seventeen on the smallest. An FDA-approved generic sildenafil tablet, by itself, is about two twenty-seven at Affinity Direct, prescription included."
+    },
+    {
+      "file": "films/bluechew-gold-review-2026/scene-6-e0d546d069d5.mp3",
+      "seconds": 7.008,
+      "text": "Every clinic we found that sells pills with apomorphine, with its price and every source, is at EDmedPrices dot com."
+    }
+  ]
+}
