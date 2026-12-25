@@ -1,0 +1,143 @@
+{
+  "slug": "cancel-hims-ro-bluechew-2027-ed-switch",
+  "page": "/providers/bluechew/cancel",
+  "readOn": "2026-12-25",
+  "stamp": "Verified seller policies & prices, Dec 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Cutting ED subscription auto-renewals in 2027",
+      "kind": "title",
+      "kicker": "2027 Auto-Renewal Switch Audit",
+      "title": "Leaving Hims, Ro, or BlueChew? How to Cancel & Cut ED Costs",
+      "sub": "Exact seller cancellation steps and lower-cost FDA-approved cash options from $17.38 to $40/month.",
+      "narration": "Looking to cut a monthly Hims, Ro, or BlueChew auto-renewal in January twenty twenty-seven? Here are each clinic's exact cancellation rules and what lower-cost FDA-approved generics actually charge."
+    },
+    {
+      "chapter": "Monthly daily tadalafil: auto-renewal vs. switchers",
+      "kind": "bars",
+      "heading": "Daily tadalafil monthly cost: major subscriptions vs. cash switchers",
+      "caption": "Verified US 30-day prices read directly from seller pages (Dec 2026)",
+      "unit": "USD per month",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Online visit + 90x 5 mg = $52.15 / 3 mo (Dec 22-24)",
+          "value": 17.38,
+          "display": "$17.38/mo",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic 5 mg, $136 / 6 mo (Dec 17)",
+          "value": 22.67,
+          "display": "$22.67/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Ro Daily Rise Gummies",
+          "note": "Compounded monthly plan (Dec 15)",
+          "value": 89.00,
+          "display": "$89/mo",
+          "tone": "compounded"
+        },
+        {
+          "label": "BlueChew DailyTAD",
+          "note": "Compounded monthly chew plan (Dec 22)",
+          "value": 100.00,
+          "display": "$100/mo",
+          "tone": "compounded"
+        }
+      ],
+      "narration": "For daily tadalafil, BlueChew DailyTAD runs one hundred dollars a month compounded, read December twenty-second, and Ro Daily Rise Gummies run eighty-nine dollars a month compounded, read December fifteenth. Switching to FDA-approved generic daily tadalafil five milligrams drops that to twenty-two dollars sixty-seven a month at Affinity Direct on a six-month plan, read December seventeenth, or about seventeen dollars thirty-eight per thirty days by pairing a thirty-nine dollar Sesame visit with ninety tablets at Cost Plus Drugs."
+    },
+    {
+      "chapter": "As-needed generic pills: per-dose switchers",
+      "kind": "bars",
+      "heading": "As-needed generic sildenafil & tadalafil per dose (Rx included)",
+      "caption": "Verified per-dose rates at FDA-approved US online clinics (Dec 2026)",
+      "unit": "USD per dose",
+      "bars": [
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic 100 mg / 20 mg, $136 for 60 doses (Dec 17)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Helimeds",
+          "note": "FDA generic sildenafil, $160 for 64 doses (Dec 22)",
+          "value": 2.50,
+          "display": "$2.50",
+          "tone": "clinic"
+        },
+        {
+          "label": "Wellorithm",
+          "note": "FDA generic tadalafil, $237 for 90 doses (Dec 25)",
+          "value": 2.63,
+          "display": "$2.63",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims / Ro (base)",
+          "note": "FDA generic sildenafil per-use base rate (Dec 15-22)",
+          "value": 4.00,
+          "display": "$4.00",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "On as-needed FDA-approved generic pills with the prescription included, Hims and Ro start at four dollars a dose, read December fifteenth to twenty-second. Switching to multi-month FDA-approved generic plans brings the cost down to two dollars twenty-seven a dose at Affinity Direct, two dollars fifty at Helimeds, or two dollars sixty-three for tadalafil at Wellorithm, read December twenty-fifth."
+    },
+    {
+      "chapter": "How to cancel Hims, Ro, and BlueChew",
+      "kind": "stat",
+      "heading": "Cancel before your next renewal date",
+      "value": "48 hours",
+      "label": "Hims requires canceling at least 48 hours before your next order date under Discontinue plan",
+      "range": "BlueChew: Put On Hold or support@bluechew.com (Dec 22); Ro: cancel inside your Ro account (Dec 15)",
+      "narration": "Check each clinic's exact cutoff before switching. Hims's help page, read December twenty-second, says to log in and select Discontinue plan at least forty-eight hours before your next order date. BlueChew, read December twenty-second, lets you select Put On Hold in your account or email support. Ro, read December fifteenth, lets you cancel directly in your Ro account."
+    },
+    {
+      "chapter": "Stopping telehealth subscriptions completely",
+      "kind": "versus",
+      "heading": "Monthly clinic auto-renewal vs. standalone Rx + cash pharmacy",
+      "left": {
+        "value": "$89-$100/mo",
+        "label": "Compounded daily auto-renewals",
+        "note": "Ro Daily Rise ($89/mo, Dec 15) & BlueChew DailyTAD ($100/mo, Dec 22)",
+        "tone": "compounded"
+      },
+      "right": {
+        "value": "$52.15 / 3 mo",
+        "label": "Sesame $39 visit + 90x 5 mg Cost Plus",
+        "note": "~$17.38/30 days, no telehealth subscription (Dec 22-24)",
+        "tone": "pharmacy"
+      },
+      "narration": "If you want no telehealth subscription at all, a one-time thirty-nine dollar Sesame online visit paired with ninety five-milligram daily tadalafil tablets at Cost Plus Drugs totals fifty-two dollars fifteen for three months, compared with eighty-nine to one hundred dollars a month on compounded daily plans."
+    },
+    {
+      "chapter": "Full cancellation guides and lower-cost alternatives",
+      "kind": "outro",
+      "url": "edmedprices.com/providers/bluechew/cancel",
+      "lines": [
+        "Exact cancel steps & cheaper alternatives for BlueChew, Hims, and Ro.",
+        "Prescription required. Informational only, not medical advice."
+      ],
+      "narration": "Read exact cancellation quotes and compare lower-cost FDA-approved clinics for BlueChew, Hims, and Ro at E D med prices dot com, slash providers, slash bluechew, slash cancel. A prescription from a licensed clinician is required."
+    }
+  ],
+  "youtube": {
+    "title": "How to Cancel Hims, Ro, or BlueChew in 2027 & Cut Monthly ED Auto-Renewal Costs",
+    "shortsTitle": "Cut Your Hims, Ro, or BlueChew Bill in 2027 ($100/mo vs $17-$23)",
+    "description": "Verified cancellation policies and lower-cost US cash-pay alternatives for men leaving Hims, Ro, or BlueChew auto-renewals in 2027 (every figure read directly from seller pages in December 2026):\n\n- Cancellation rules quoted from seller pages: Hims requires canceling in your account under Discontinue plan at least 48 hours before your next order date (Dec 22); BlueChew allows Put On Hold in your account or emailing support@bluechew.com (Dec 22); Ro allows canceling in your Ro account (Dec 15).\n- Daily tadalafil switchers: BlueChew DailyTAD ($100/mo compounded, Dec 22) and Ro Daily Rise Gummies ($89/mo compounded, Dec 15) vs. Affinity Direct FDA generic 5 mg $22.67/mo ($136/6 mo, Dec 17) or Sesame $39 online visit + 90x 5 mg at Cost Plus Drugs = $52.15 (~$17.38/30 days, Dec 22-24).\n- As-needed FDA generic switchers: Hims and Ro base sildenafil from $4/dose (Dec 15-22) vs. Affinity Direct $2.27/dose ($136 for 60, Dec 17), Helimeds $2.50/dose ($160 for 64, excl. CA/AK, Dec 22), and Wellorithm tadalafil $2.63/dose ($237 for 90, Dec 25).\n\nA prescription from a licensed US clinician is required. Compounded medications are not FDA-approved. Informational only, not medical advice.\n\n{chapters}\n\nExact cancel policies & cheaper alternatives:\n{link}",
+    "tags": [
+      "how to cancel hims",
+      "how to cancel bluechew",
+      "how to cancel ro",
+      "cheaper than bluechew 2027",
+      "cheaper than hims ed",
+      "edmedprices"
+    ]
+  }
+}

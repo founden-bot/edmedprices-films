@@ -1,0 +1,134 @@
+{
+  "slug": "daily-tadalafil-5mg-bph-prior-auth-2027",
+  "page": "/prices/bph",
+  "readOn": "2026-12-25",
+  "stamp": "Verified US cash prices, Dec 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Daily tadalafil 5 mg for BPH and ED in 2027",
+      "kind": "title",
+      "kicker": "2027 BPH & ED Cash Audit",
+      "title": "Daily Tadalafil 5 mg for BPH & ED: Cash Pay vs. Prior Auth",
+      "sub": "FDA-approved for both enlarged prostate and ED. Verified US cash routes from $4.24 to $45/month.",
+      "narration": "Facing a twenty twenty-seven insurance prior authorization or Medicare Part D denial for daily tadalafil five milligrams for BPH and erectile dysfunction? Here is what US cash pharmacies and online clinics actually charge without insurance."
+    },
+    {
+      "chapter": "FDA-approved dual use",
+      "kind": "stat",
+      "heading": "Daily tadalafil 5 mg (generic Cialis) FDA label",
+      "value": "5 mg daily",
+      "label": "FDA-approved for benign prostatic hyperplasia (BPH), erectile dysfunction (ED), and both together",
+      "range": "DailyMed Cialis prescribing label (checked Dec 4, 2026); sildenafil is not FDA-approved for BPH",
+      "narration": "According to the US FDA DailyMed prescribing label for Cialis, checked December fourth, twenty twenty-six, tadalafil five milligrams once daily is FDA-approved for urinary symptoms of benign prostatic hyperplasia, erectile dysfunction, and both together. Sildenafil is not FDA-approved for BPH."
+    },
+    {
+      "chapter": "Cash routes that skip prior authorization",
+      "kind": "bars",
+      "heading": "Daily tadalafil 5 mg cash cost per 30 days (no insurance)",
+      "caption": "Verified US cash prices read directly from seller pages (Dec 2026)",
+      "unit": "USD per 30 days",
+      "bars": [
+        {
+          "label": "Cost Plus Drugs (own Rx)",
+          "note": "30x 5 mg + shipping ~$11.22, or 90x 2.5 mg ~$4.24 (Dec 22-24)",
+          "value": 11.22,
+          "display": "$11.22/mo",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Online ED visit + 90x 5 mg = $52.15 for 3 mo (Dec 22-24)",
+          "value": 17.38,
+          "display": "$17.38/mo",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "Rx included · FDA generic 5 mg, $136 / 6 mo (Dec 17)",
+          "value": 22.67,
+          "display": "$22.67/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims",
+          "note": "Rx included · FDA generic daily, all 50 states (Dec 22)",
+          "value": 40.00,
+          "display": "$40/mo",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "Cash pay skips insurance prior authorization completely. With an existing prescription, thirty five-milligram tablets at Cost Plus Drugs run eleven dollars twenty-two shipped, read December twenty-second. Need an online prescription too? A thirty-nine dollar Sesame visit plus ninety five-milligram tablets at Cost Plus Drugs totals fifty-two dollars fifteen, about seventeen dollars thirty-eight per thirty days. All-inclusive online clinics start at twenty-two dollars sixty-seven a month at Affinity Direct on a six-month plan, read December seventeenth, or forty dollars a month at Hims, read December twenty-second."
+    },
+    {
+      "chapter": "Flomax and safety warnings",
+      "kind": "stat",
+      "heading": "BPH safety check: Flomax (tamsulosin) and nitrates",
+      "value": "Ask First",
+      "label": "DailyMed Cialis label does not recommend combining tadalafil with alpha-blockers for BPH",
+      "range": "Contraindicated with organic nitrates and riociguat (DailyMed, Dec 4, 2026)",
+      "narration": "Before starting daily tadalafil five milligrams for an enlarged prostate, check your current prescriptions. The FDA Cialis prescribing label, checked December fourth, twenty twenty-six, does not recommend combining tadalafil with alpha-blockers like Flomax for BPH, and tadalafil must never be taken with nitrates."
+    },
+    {
+      "chapter": "More FDA-approved daily 5 mg options",
+      "kind": "bars",
+      "heading": "More verified daily tadalafil 5 mg clinics (Rx included)",
+      "caption": "All-inclusive 30-day cash rate for FDA-approved generic 5 mg (Dec 2026)",
+      "unit": "USD per 30 days",
+      "bars": [
+        {
+          "label": "Affinity Direct (6-mo)",
+          "note": "$136 every 6 months, 180 tablets (Dec 17)",
+          "value": 22.67,
+          "display": "$22.67/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims (monthly)",
+          "note": "FDA generic daily, all 50 states (Dec 22)",
+          "value": 40.00,
+          "display": "$40/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Helimeds (3-mo)",
+          "note": "$135 every 3 months, 90 tablets, excl. CA/AK (Dec 22)",
+          "value": 45.00,
+          "display": "$45/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "VevaMD (monthly)",
+          "note": "FDA generic 5 mg, excl. ND (Dec 24)",
+          "value": 69.00,
+          "display": "$69/mo",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "Comparing all-inclusive clinics for FDA-approved daily tadalafil five milligrams: Affinity Direct is twenty-two dollars sixty-seven a month on a six-month fill, Hims starts at forty dollars a month nationwide, Helimeds is forty-five dollars a month billed quarterly outside California and Alaska, and VevaMD starts at sixty-nine dollars a month."
+    },
+    {
+      "chapter": "Full BPH & ED daily 5 mg cash table",
+      "kind": "outro",
+      "url": "edmedprices.com/prices/bph",
+      "lines": [
+        "Compare daily tadalafil 5 mg cash pharmacies & clinics with no prior auth.",
+        "Prescription required. Informational only, not medical advice."
+      ],
+      "narration": "See the complete daily tadalafil five milligram BPH and ED cash comparison, including HSA and FSA rules, at E D med prices dot com, slash prices, slash B P H. A prescription from a licensed clinician is required."
+    }
+  ],
+  "youtube": {
+    "title": "Daily Tadalafil 5 mg for BPH & ED (2027): Cash Pay vs. Insurance Prior-Auth Denials",
+    "shortsTitle": "Insurance Denied Daily Tadalafil 5 mg for BPH? ($11-$40 Cash)",
+    "description": "Verified 2027 US cash-pay prices for FDA-approved daily tadalafil 5 mg (generic Cialis) for benign prostatic hyperplasia (BPH) and erectile dysfunction (ED), read directly from US seller pages in December 2026:\n\n- FDA DailyMed Cialis prescribing label (checked Dec 4, 2026): tadalafil 5 mg once daily is FDA-approved for BPH, ED, and both together. Sildenafil is not FDA-approved for BPH.\n- Cash pharmacy (bring own Rx): Cost Plus Drugs 30x 5 mg ~$11.22/mo shipped (Dec 22), or DiRx 30x 5 mg $14/mo with delivery (Dec 22).\n- Standalone online Rx visit + pharmacy: Sesame $39 online ED visit + 90x 5 mg at Cost Plus Drugs = $52.15 (~$17.38/30 days, Dec 22-24).\n- All-inclusive online clinics (Rx included, no insurance or prior auth): Affinity Direct $22.67/mo ($136/6 mo, Dec 17), Hims from $40/mo (all 50 states, Dec 22), Helimeds $45/mo ($135/3 mo, excl. CA/AK, Dec 22), VevaMD from $69/mo (excl. ND, Dec 24).\n\nA prescription from a licensed US clinician is required. Tadalafil is contraindicated with organic nitrates and riociguat; the FDA label does not recommend combining tadalafil with alpha-blockers such as Flomax for BPH. Informational only, not medical advice.\n\n{chapters}\n\nFull BPH & ED daily 5 mg cash table:\n{link}",
+    "tags": [
+      "daily tadalafil 5mg for bph",
+      "cialis 5mg bph cost without insurance",
+      "tadalafil prior authorization denied",
+      "medicare part d tadalafil bph",
+      "daily tadalafil cash price 2027",
+      "edmedprices"
+    ]
+  }
+}
