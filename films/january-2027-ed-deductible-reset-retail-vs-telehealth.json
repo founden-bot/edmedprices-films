@@ -1,0 +1,150 @@
+{
+  "slug": "january-2027-ed-deductible-reset-retail-vs-telehealth",
+  "page": "/prices/hsa-fsa",
+  "readOn": "2026-12-25",
+  "stamp": "Verified US prices, read Dec 2026",
+  "shorts": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "January 2027 deductible reset",
+      "kind": "title",
+      "kicker": "January 2027 Cost Audit",
+      "title": "Deductible Reset: Retail vs. Telehealth ED Costs",
+      "sub": "First order plus refill for generic sildenafil & daily tadalafil",
+      "narration": "When US health insurance deductibles reset on January first, twenty twenty-seven, paying for an office visit plus a retail pharmacy fill for generic Viagra or daily Cialis can cost hundreds of dollars. Here is what real first-order and refill cash totals look like across US pharmacies and online clinics."
+    },
+    {
+      "chapter": "Retail counter vs online clinic",
+      "kind": "versus",
+      "heading": "Before your deductible is met: sildenafil 100 mg",
+      "left": {
+        "value": "$684",
+        "label": "Walmart counter, no coupon",
+        "note": "30 tablets average without coupon (SingleCare, read Dec 23, 2026) + doctor visit",
+        "tone": "brand"
+      },
+      "right": {
+        "value": "$42.50",
+        "label": "Affinity Direct, Rx included",
+        "note": "10x 100 mg auto-refill ($85 for 2 months), HSA/FSA receipt (read Dec 17, 2026)",
+        "tone": "clinic"
+      },
+      "narration": "Without a coupon, SingleCare's last-month fill average for thirty generic sildenafil one hundred milligram tablets was six hundred eighty-four dollars at Walmart, before you even pay for a doctor visit. By comparison, an all-inclusive online clinic like Affinity Direct lists ten FDA-approved one hundred milligram tablets for forty-two dollars fifty a month on auto-refill, or eighty-five dollars across two months, prescription included."
+    },
+    {
+      "chapter": "Sildenafil: first order + refill",
+      "kind": "bars",
+      "heading": "Generic sildenafil: 2-fill cash total",
+      "caption": "First order plus next refill (prescription included, or $39 Sesame visit + store coupon)",
+      "unit": "Verified 2-fill cash total (USD)",
+      "bars": [
+        {
+          "label": "Ro (Roman)",
+          "note": "8x 25 mg/mo · $32 first + $32 refill · HSA/FSA receipt (read Dec 15, 2026)",
+          "value": 64,
+          "display": "$64",
+          "tone": "clinic"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "10x 100 mg/mo · $42.50 first + $42.50 refill · HSA/FSA receipt (read Dec 17, 2026)",
+          "value": 85,
+          "display": "$85",
+          "tone": "clinic"
+        },
+        {
+          "label": "CVS + $39 Sesame visit",
+          "note": "30x 100 mg · $65.54 first + $26.54 SingleCare refill (read Dec 23, 2026)",
+          "value": 92.08,
+          "display": "$92",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Helimeds",
+          "note": "16x 50 or 100 mg/mo · $64 first + $64 refill (read Dec 22, 2026)",
+          "value": 128,
+          "display": "$128",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "Looking at two full fills of FDA-approved generic sildenafil, Ro starts at thirty-two dollars a month for eight twenty-five milligram tablets, or sixty-four dollars for two months. Affinity Direct is eighty-five dollars across two months for ten one hundred milligram tablets per fill. Or pair a thirty-nine dollar HSA-eligible Sesame video visit with a SingleCare coupon at CVS: sixty-five dollars fifty-four for your first thirty-tablet fill and twenty-six fifty-four on your refill, about ninety-two dollars total."
+    },
+    {
+      "chapter": "Daily tadalafil 5 mg: 2-fill total",
+      "kind": "bars",
+      "heading": "Daily generic tadalafil 5 mg: 2-month & 6-month totals",
+      "caption": "Prescription review included vs. separate $39 visit + retail coupon",
+      "unit": "Verified 2-fill total (USD)",
+      "bars": [
+        {
+          "label": "Hims (2 months)",
+          "note": "Daily generic tadalafil · from $40/mo + $40 refill (read Dec 22, 2026)",
+          "value": 80,
+          "display": "$80",
+          "tone": "clinic"
+        },
+        {
+          "label": "Affinity Direct (2 mo)",
+          "note": "30x 5 mg/mo · $42.50 first + $42.50 refill · HSA/FSA receipt (read Dec 17, 2026)",
+          "value": 85,
+          "display": "$85",
+          "tone": "clinic"
+        },
+        {
+          "label": "CVS + $39 visit (6 mo)",
+          "note": "90x 5 mg · $74.94 first + $35.94 SingleCare refill (read Dec 23, 2026)",
+          "value": 110.88,
+          "display": "$111",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Walmart no coupon (6 mo)",
+          "note": "90x 5 mg · $295.36 avg x 2 fills + doctor visit (read Dec 23, 2026)",
+          "value": 590.72,
+          "display": "$591+",
+          "tone": "brand"
+        }
+      ],
+      "narration": "For daily generic tadalafil five milligrams, Hims starts at forty dollars a month, eighty dollars for two months, with the prescription included. Affinity Direct is forty-two fifty a month, eighty-five dollars for two months, with downloadable HSA and FSA receipts. Pairing a thirty-nine dollar Sesame visit with ninety-day SingleCare fills at CVS comes to about one hundred eleven dollars for six months, compared with five hundred ninety-one dollars plus a doctor visit at Walmart's uncouponed average."
+    },
+    {
+      "chapter": "Using fresh 2027 FSA and HSA funds",
+      "kind": "stat",
+      "heading": "Fresh January 2027 FSA & HSA rules",
+      "value": "Pub 502",
+      "label": "Prescribed generic ED meds & telehealth visits qualify under IRS Publication 502",
+      "range": "Keep your itemized clinic invoice + pharmacy label for reimbursement",
+      "narration": "Under IRS Publication five oh two, prescription ED medications and clinician evaluations generally qualify as eligible HSA and FSA expenses, though your plan administrator makes the final call. Some clinics accept HSA and FSA cards directly at checkout, while others like Ro and Affinity Direct provide itemized receipts you submit for reimbursement."
+    },
+    {
+      "chapter": "Compare every clinic and store",
+      "kind": "outro",
+      "url": "edmedprices.com/prices/hsa-fsa",
+      "lines": [
+        "Prescription required for all ED medications shown.",
+        "Informational price comparison only, not medical or tax advice."
+      ],
+      "narration": "See the full January twenty twenty-seven retail versus telehealth first-order and refill table, plus our free two-page printable HSA and FSA checklist, at EDmedPrices dot com, slash prices, slash hsa dash fsa."
+    }
+  ],
+  "youtube": {
+    "title": "January 2027 ED Deductible Reset: Retail Pharmacy vs. Cash Telehealth & HSA/FSA Costs",
+    "shortsTitle": "Jan 2027 Deductible Reset: $684 Retail Viagra vs $42.50 Telehealth?",
+    "description": "When US health insurance deductibles reset on January 1, 2027, paying an office visit plus a retail counter fill for generic sildenafil or daily tadalafil can cost hundreds more than cash-pay telehealth or a $39 online Rx visit paired with a store coupon.\n\nCompare verified first-order and refill totals plus HSA/FSA policies:\n{link}\n\n{chapters}\n\nA prescription from a licensed US clinician is required for every ED medication shown. Under IRS Publication 502, prescribed ED treatments generally qualify for HSA and FSA funds, subject to your plan administrator. EDmedPrices.com compares published cash prices and does not prescribe or sell medication.",
+    "tags": [
+      "sildenafil cost 2027",
+      "tadalafil cost 2027",
+      "generic viagra cost without insurance",
+      "daily cialis cost 2027",
+      "hsa fsa ed meds",
+      "deductible reset prescription cost",
+      "retail pharmacy vs telehealth",
+      "generic sildenafil price comparison"
+    ]
+  }
+}
