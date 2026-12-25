@@ -38,6 +38,8 @@ export type Scene = { chapter: string } & (
 
 export type Film = {
   slug: string;
+  /** Optional language for on-screen legend and outro chrome ("en" default, "es" for US Spanish). */
+  lang?: "en" | "es";
   /** The page of edmedprices.com this film answers for and links to. */
   page: string;
   /** The day the page's prices were read for this film (YYYY-MM-DD). */

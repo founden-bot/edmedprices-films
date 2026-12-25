@@ -33,15 +33,16 @@ const C = {
   accent: "#B4533A",
 };
 
-const TONE: Record<Tone, { bar: string; label: string }> = {
-  pharmacy: { bar: C.ink, label: "Cash pharmacy, bring a prescription" },
-  device: { bar: C.ink, label: "No prescription needed" },
+const TONE: Record<Tone, { bar: string; label: string; labelEs: string }> = {
+  pharmacy: { bar: C.ink, label: "Cash pharmacy, bring a prescription", labelEs: "Farmacia, con tu receta" },
+  device: { bar: C.ink, label: "No prescription needed", labelEs: "Sin receta" },
   /** Rows whose kind needs no key (a hospital's price, a share): the color alone. */
-  plain: { bar: C.blue, label: "" },
-  clinic: { bar: C.blue, label: "Online clinic, prescription included" },
-  brand: { bar: C.accent, label: "Brand name" },
-  compounded: { bar: "#71717A", label: "Compounded" },
+  plain: { bar: C.blue, label: "", labelEs: "" },
+  clinic: { bar: C.blue, label: "Online clinic, prescription included", labelEs: "Clínica online, receta incluida" },
+  brand: { bar: C.accent, label: "Brand name", labelEs: "De marca" },
+  compounded: { bar: "#71717A", label: "Compounded", labelEs: "Compuesto" },
 };
+const toneLabel = (t: Tone, lang?: "en" | "es") => (lang === "es" ? TONE[t].labelEs : TONE[t].label);
 
 export const FPS = 30;
 const LEAD = 0.25; // seconds of picture before the voice starts in each scene
@@ -266,10 +267,10 @@ const BarRow: React.FC<{ bar: Bar; max: number; index: number }> = ({ bar, max, 
   );
 };
 
-const BarsScene: React.FC<{ s: Extract<Scene, { kind: "bars" }> }> = ({ s }) => {
+const BarsScene: React.FC<{ s: Extract<Scene, { kind: "bars" }>; lang?: "en" | "es" }> = ({ s, lang }) => {
   const { u, vertical, pad } = useLayout();
   const max = Math.max(...s.bars.map((b) => b.value)) * 1.04;
-  const tones = Array.from(new Set(s.bars.map((b) => b.tone))).filter((t) => TONE[t].label);
+  const tones = Array.from(new Set(s.bars.map((b) => b.tone))).filter((t) => toneLabel(t, lang));
   return (
     <AbsoluteFill style={{ padding: pad, paddingTop: (vertical ? 230 : 160) * u, paddingBottom: (vertical ? 460 : 150) * u }}>
       <Heading text={s.heading} caption={s.caption} />
@@ -291,7 +292,7 @@ const BarsScene: React.FC<{ s: Extract<Scene, { kind: "bars" }> }> = ({ s }) => 
         {tones.map((t) => (
           <span key={t} style={{ display: "flex", alignItems: "center", gap: 10 * u }}>
             <span style={{ width: 18 * u, height: 18 * u, borderRadius: 999, background: TONE[t].bar }} />
-            {TONE[t].label}
+            {toneLabel(t, lang)}
           </span>
         ))}
         <span>{s.unit}</span>
@@ -393,7 +394,7 @@ const VersusScene: React.FC<{ s: Extract<Scene, { kind: "versus" }> }> = ({ s })
   );
 };
 
-const OutroScene: React.FC<{ s: Extract<Scene, { kind: "outro" }> }> = ({ s }) => {
+const OutroScene: React.FC<{ s: Extract<Scene, { kind: "outro" }>; lang?: "en" | "es" }> = ({ s, lang }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { u, vertical, pad } = useLayout();
@@ -403,7 +404,7 @@ const OutroScene: React.FC<{ s: Extract<Scene, { kind: "outro" }> }> = ({ s }) =
       <div style={{ opacity: p, transform: `translateY(${(1 - p) * 24 * u}px)` }}>
         <Img src={staticFile("icon.svg")} style={{ width: 150 * u, height: 150 * u }} />
         <div style={{ fontFamily: display, fontWeight: 700, fontSize: (vertical ? 74 : 80) * u, color: C.ink, marginTop: 34 * u, lineHeight: 1.05, letterSpacing: -1 }}>
-          Every price, dated, seller by seller
+          {lang === "es" ? "Cada precio, con fecha, clínica por clínica" : "Every price, dated, seller by seller"}
         </div>
         <div
           style={{
@@ -439,18 +440,18 @@ const OutroScene: React.FC<{ s: Extract<Scene, { kind: "outro" }> }> = ({ s }) =
   );
 };
 
-const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
+const SceneView: React.FC<{ s: Scene; lang?: "en" | "es" }> = ({ s, lang }) => {
   switch (s.kind) {
     case "title":
       return <TitleScene s={s} />;
     case "bars":
-      return <BarsScene s={s} />;
+      return <BarsScene s={s} lang={lang} />;
     case "stat":
       return <StatScene s={s} />;
     case "versus":
       return <VersusScene s={s} />;
     case "outro":
-      return <OutroScene s={s} />;
+      return <OutroScene s={s} lang={lang} />;
   }
 };
 
@@ -466,7 +467,7 @@ export const Film: React.FC<FilmProps> = ({ film, voice }) => {
         const file = voice?.scenes[i]?.file;
         return (
           <Sequence key={i} from={start} durationInFrames={frames} premountFor={FPS}>
-            <SceneView s={s} />
+            <SceneView s={s} lang={film.lang} />
             <Captions text={s.narration} seconds={voiced ?? Math.max(3, s.narration.length / 15)} />
             {file && (
               <Sequence from={Math.round(LEAD * FPS)}>
