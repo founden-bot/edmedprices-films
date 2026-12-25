@@ -26,7 +26,7 @@
         "value": "$684",
         "label": "Walmart counter, no coupon",
         "note": "30 tablets average without coupon (SingleCare, read Dec 23, 2026) + doctor visit",
-        "tone": "brand"
+        "tone": "pharmacy"
       },
       "right": {
         "value": "$42.50",
@@ -45,28 +45,28 @@
       "bars": [
         {
           "label": "Ro (Roman)",
-          "note": "8x 25 mg/mo · $32 first + $32 refill · HSA/FSA receipt (read Dec 15, 2026)",
+          "note": "8x 25 mg · $32 + $32 refill · HSA receipt (Dec 15)",
           "value": 64,
           "display": "$64",
           "tone": "clinic"
         },
         {
           "label": "Affinity Direct",
-          "note": "10x 100 mg/mo · $42.50 first + $42.50 refill · HSA/FSA receipt (read Dec 17, 2026)",
+          "note": "10x 100 mg · $42.50 + $42.50 · HSA receipt (Dec 17)",
           "value": 85,
           "display": "$85",
           "tone": "clinic"
         },
         {
           "label": "CVS + $39 Sesame visit",
-          "note": "30x 100 mg · $65.54 first + $26.54 SingleCare refill (read Dec 23, 2026)",
+          "note": "30x 100 mg · $65.54 + $26.54 coupon refill (Dec 23)",
           "value": 92.08,
           "display": "$92",
           "tone": "pharmacy"
         },
         {
           "label": "Helimeds",
-          "note": "16x 50 or 100 mg/mo · $64 first + $64 refill (read Dec 22, 2026)",
+          "note": "16x 50/100 mg · $64 + $64 refill (Dec 22)",
           "value": 128,
           "display": "$128",
           "tone": "clinic"
@@ -83,31 +83,31 @@
       "bars": [
         {
           "label": "Hims (2 months)",
-          "note": "Daily generic tadalafil · from $40/mo + $40 refill (read Dec 22, 2026)",
+          "note": "Daily generic · from $40 + $40 refill (Dec 22)",
           "value": 80,
           "display": "$80",
           "tone": "clinic"
         },
         {
           "label": "Affinity Direct (2 mo)",
-          "note": "30x 5 mg/mo · $42.50 first + $42.50 refill · HSA/FSA receipt (read Dec 17, 2026)",
+          "note": "30x 5 mg · $42.50 + $42.50 · HSA receipt (Dec 17)",
           "value": 85,
           "display": "$85",
           "tone": "clinic"
         },
         {
           "label": "CVS + $39 visit (6 mo)",
-          "note": "90x 5 mg · $74.94 first + $35.94 SingleCare refill (read Dec 23, 2026)",
+          "note": "90x 5 mg · $74.94 + $35.94 coupon refill (Dec 23)",
           "value": 110.88,
           "display": "$111",
           "tone": "pharmacy"
         },
         {
           "label": "Walmart no coupon (6 mo)",
-          "note": "90x 5 mg · $295.36 avg x 2 fills + doctor visit (read Dec 23, 2026)",
+          "note": "90x 5 mg · $295.36 avg x 2 + doctor visit (Dec 23)",
           "value": 590.72,
           "display": "$591+",
-          "tone": "brand"
+          "tone": "pharmacy"
         }
       ],
       "narration": "For daily generic tadalafil five milligrams, Hims starts at forty dollars a month, eighty dollars for two months, with the prescription included. Affinity Direct is forty-two fifty a month, eighty-five dollars for two months, with downloadable HSA and FSA receipts. Pairing a thirty-nine dollar Sesame visit with ninety-day SingleCare fills at CVS comes to about one hundred eleven dollars for six months, compared with five hundred ninety-one dollars plus a doctor visit at Walmart's uncouponed average."
