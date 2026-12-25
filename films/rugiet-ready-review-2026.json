@@ -1,9 +1,14 @@
 {
   "slug": "rugiet-ready-review-2026",
   "page": "/providers/rugiet/legit",
-  "readOn": "2026-12-23",
-  "stamp": "Public record and clinic prices, Dec 2026",
-  "shorts": [0, 1, 3, 5],
+  "readOn": "2026-12-25",
+  "stamp": "Public record and clinic prices, Nov and Dec 2026",
+  "shorts": [
+    0,
+    1,
+    3,
+    5
+  ],
   "scenes": [
     {
       "chapter": "What Rugiet Ready is",
@@ -16,17 +21,17 @@
     {
       "chapter": "Trustpilot and BBB record",
       "kind": "versus",
-      "heading": "Rugiet public record, read Dec 2026",
+      "heading": "Rugiet public record",
       "left": {
         "value": "4.3 / 5",
         "label": "Trustpilot",
-        "note": "1,905 reviews, 11% one-star, 100% negative replies",
+        "note": "1,905 reviews, 11% one-star, 100% negative replies, read 23 Dec 2026",
         "tone": "plain"
       },
       "right": {
         "value": "BBB A+",
         "label": "Better Business Bureau",
-        "note": "Accredited, Austin TX (43 complaints in 3 years)",
+        "note": "Accredited, Austin TX, 43 complaints in 3 years, read 30 Nov 2026",
         "tone": "plain"
       },
       "narration": "On December twenty-third, Trustpilot showed four point three out of five from one thousand nine hundred five reviews. Eleven percent gave one star, and Rugiet replied to one hundred percent of negative reviews. The Better Business Bureau rated Rugiet A plus, accredited, with forty-three complaints in three years when read on November thirtieth."
@@ -34,11 +39,11 @@
     {
       "chapter": "Compounded, not FDA-approved",
       "kind": "stat",
-      "heading": "Rugiet Ready listed price, read 15 Dec 2026",
-      "value": "$7.29",
-      "label": "starting price per dose for compounded sildenafil + tadalafil + apomorphine troche",
-      "range": "Free online visit; pack quantity and billing interval not stated on the page",
-      "narration": "Rugiet lists Rugiet Ready starting from seven dollars twenty-nine cents a dose, with a free online consultation. Its public page does not state the pack size or billing interval before intake. Because it combines three drugs into one compounded troche, FDA has not reviewed or approved the finished product."
+      "heading": "Rugiet Ready's price, read 25 Dec 2026",
+      "value": "$79",
+      "label": "a month for 6 doses of the compounded sildenafil + tadalafil + apomorphine troche, about $13.17 a dose",
+      "range": "Rugiet also advertises \"from $7.29 per dose\" and doesn't say for how many doses",
+      "narration": "Rugiet's shop sells six doses of Rugiet Ready for seventy-nine dollars a month, about thirteen dollars seventeen cents a dose, with a free online consultation. It also advertises a starting price of seven dollars twenty-nine cents a dose, without saying for how many doses. Because it combines three drugs into one compounded troche, FDA has not reviewed or approved the finished product."
     },
     {
       "chapter": "Same 3 ingredients vs single generics",
@@ -62,21 +67,21 @@
           "tone": "clinic"
         },
         {
-          "label": "Rugiet Ready (compounded)",
-          "note": "Sildenafil + tadalafil + apomorphine, starting rate",
-          "value": 7.29,
-          "display": "$7.29",
-          "tone": "compounded"
-        },
-        {
           "label": "Direct Meds DirectMax",
           "note": "Same 3 ingredients, compounded, 6 doses, free ship",
           "value": 8.78,
           "display": "$8.78",
           "tone": "compounded"
+        },
+        {
+          "label": "Rugiet Ready (compounded)",
+          "note": "Sildenafil + tadalafil + apomorphine, $79/mo for 6 doses",
+          "value": 13.17,
+          "display": "$13.17",
+          "tone": "compounded"
         }
       ],
-      "narration": "Comparing the exact same three-ingredient compounded blend: Rugiet Ready starts at seven dollars twenty-nine cents a dose, and Direct Meds DirectMax is eight dollars seventy-eight cents a dose for six doses with free shipping. For context, single-ingredient FDA-approved generic tablets cost much less: Wellorithm tadalafil is one dollar ninety-nine cents a dose for ninety tablets, and Ro sildenafil starts at four dollars a dose."
+      "narration": "Comparing the same three-ingredient compounded blend, six doses at a time: Direct Meds DirectMax is eight dollars seventy-eight cents a dose with free shipping, and Rugiet Ready is about thirteen dollars seventeen cents. For context, single-ingredient FDA-approved generic tablets cost much less: Wellorithm tadalafil is one dollar ninety-nine cents a dose for ninety tablets, and Ro sildenafil starts at four dollars a dose."
     },
     {
       "chapter": "How prescribing works",
@@ -100,8 +105,8 @@
   ],
   "youtube": {
     "title": "Rugiet Ready Reviews 2026: Trustpilot, BBB Record, 3-in-1 Ingredients & Cost",
-    "shortsTitle": "Rugiet Ready Review: $7.29 Compounded 3-in-1 vs $1.99 Generic",
-    "description": "What Rugiet's public record and own pages show as of December 2026: Trustpilot 4.3/5 from 1,905 reviews (11% one-star, 100% reply rate on negative reviews, read Dec 23, 2026) and BBB A+ accredited (43 complaints in 3 years, read Nov 30, 2026).\n\nRugiet Ready is a compounded sublingual troche combining sildenafil, tadalafil, and apomorphine (compounded medications are not FDA-approved). Rugiet lists it from $7.29 per dose with a free online consultation (read Dec 15, 2026; pack size and billing interval not stated before intake). Same 3-ingredient compounded comparison: Direct Meds DirectMax is $8.78/dose for 6 doses with free shipping (read Dec 22, 2026). Single-ingredient FDA-approved generic tablets: Wellorithm tadalafil $1.99/dose ($179 every 12 weeks for 90 tablets, read Dec 22, 2026) and Ro sildenafil from $4.00/dose ($32/month for 8 tablets, read Dec 15, 2026).\n\nA prescription from a licensed provider is required for all prescription ED medications. Informational only, not medical advice.\n\n{chapters}\n\nFull Rugiet record and same-blend comparison:\n{link}",
+    "shortsTitle": "Rugiet Ready Review: $79 for 6 Doses, What's in It",
+    "description": "What Rugiet's public record and own pages show as of December 2026: Trustpilot 4.3/5 from 1,905 reviews (11% one-star, 100% reply rate on negative reviews, read Dec 23, 2026) and BBB A+ accredited (43 complaints in 3 years, read Nov 30, 2026).\n\nRugiet Ready is a compounded sublingual troche combining sildenafil, tadalafil, and apomorphine (compounded medications are not FDA-approved). Rugiet sells 6 doses for $79 a month, about $13.17 a dose, with a free online consultation, and also advertises from $7.29 per dose without saying for how many doses (read Dec 25, 2026). Same 3-ingredient compounded comparison: Direct Meds DirectMax is $8.78/dose for 6 doses with free shipping (read Dec 22, 2026). Single-ingredient FDA-approved generic tablets: Wellorithm tadalafil $1.99/dose ($179 every 12 weeks for 90 tablets, read Dec 22, 2026) and Ro sildenafil from $4.00/dose ($32/month for 8 tablets, read Dec 15, 2026).\n\nA prescription from a licensed provider is required for all prescription ED medications. Informational only, not medical advice.\n\n{chapters}\n\nFull Rugiet record and same-blend comparison:\n{link}",
     "tags": [
       "rugiet ready reviews",
       "rugiet ready",
