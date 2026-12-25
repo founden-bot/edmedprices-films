@@ -1,0 +1,151 @@
+{
+  "slug": "precio-sildenafil-tadalafil-eeuu-2027",
+  "lang": "es",
+  "page": "/es/precios/sildenafil",
+  "readOn": "2026-12-25",
+  "stamp": "Precios verificados en EE. UU., dic 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Precios reales en EE. UU. sin seguro",
+      "kind": "title",
+      "kicker": "Comparativa 2027 en Español",
+      "title": "Precio de Viagra y Cialis Genérico en EE. UU.",
+      "sub": "De $0.14 en farmacia y $2.27 en clínica online frente a $58-$60 de marca",
+      "narration": "Cuánto cuestan realmente el sildenafil y el tadalafil genéricos sin seguro médico en Estados Unidos para dos mil veintisiete? Comparamos farmacias en efectivo y clínicas online con receta médica incluida directamente desde sus páginas oficiales."
+    },
+    {
+      "chapter": "Brecha de precio: genérico vs marca original",
+      "kind": "versus",
+      "heading": "Mismo ingrediente activo, hasta 96% a 99% menos",
+      "left": {
+        "value": "$0.14",
+        "label": "Sildenafil genérico (farmacia)",
+        "note": "Cost Plus Drugs, 90x 25 mg con envío (leído 24 dic 2026; con receta propia)",
+        "tone": "pharmacy"
+      },
+      "right": {
+        "value": "$58.58",
+        "label": "Viagra original (Costco)",
+        "note": "30x 25 mg en efectivo (22 dic 2026); Cialis original $60.81 en Amazon",
+        "tone": "brand"
+      },
+      "narration": "Si ya tienes receta médica en Estados Unidos, el sildenafil genérico cuesta alrededor de catorce centavos por dosis con envío en Cost Plus Drugs, leído el veinticuatro de diciembre de dos mil veintiséis, y el tadalafil genérico diecisiete centavos por dosis. En cambio, el Viagra de marca cuesta cincuenta y ocho dólares con cincuenta y ocho centavos por dosis en Costco, y el Cialis de marca sesenta dólares ochenta y uno en Amazon Pharmacy."
+    },
+    {
+      "chapter": "Clínicas online con receta incluida (sildenafil)",
+      "kind": "bars",
+      "heading": "Sildenafil genérico FDA con receta online incluida",
+      "caption": "Precio verificado por dosis en efectivo en EE. UU. (dic 2026)",
+      "unit": "USD por dosis",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Consulta online + 90x 100 mg = $54.32 total (24 dic)",
+          "value": 0.60,
+          "display": "$0.60",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "Genérico FDA 100 mg, $136 cada 6 meses por 60 (17 dic)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Helimeds",
+          "note": "Genérico FDA, excluye CA y AK (22 dic)",
+          "value": 2.50,
+          "display": "$2.50",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthyMale",
+          "note": "Genérico FDA, 20 tabletas por $79 (22 dic)",
+          "value": 3.95,
+          "display": "$3.95",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims / Ro",
+          "note": "Genérico FDA, planes mensuales (15-22 dic)",
+          "value": 4.00,
+          "display": "$4.00",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "No tienes receta todavía? Una consulta online de treinta y nueve dólares en Sesame enviada a Cost Plus Drugs por noventa tabletas de cien miligramos suma cincuenta y cuatro dólares con treinta y dos centavos, unos sesenta centavos por tableta. En clínicas todo incluido aprobadas por la FDA, Affinity Direct promedia dos dólares veintisiete por dosis en plan semestral, Helimeds dos cincuenta fuera de California y Alaska, HealthyMale tres noventa y cinco, y los planes mensuales de Hims y Ro empiezan en cuatro dólares por dosis."
+    },
+    {
+      "chapter": "Tadalafil genérico (Cialis genérico) online",
+      "kind": "bars",
+      "heading": "Tadalafil genérico con receta online incluida",
+      "caption": "Dosis según necesidad y plan diario en EE. UU. (dic 2026)",
+      "unit": "USD por dosis",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Consulta online + 90x 20 mg = $54.32 total (24 dic)",
+          "value": 0.60,
+          "display": "$0.60",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "Genérico FDA 20 mg, $136 cada 6 meses (17 dic)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Wellorithm",
+          "note": "Genérico FDA, $237 cada 12 semanas por 90 dosis (25 dic)",
+          "value": 2.63,
+          "display": "$2.63",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthRX (compuesto)",
+          "note": "Compuesto plan 3 meses, no aprobado por FDA (22 dic)",
+          "value": 5.71,
+          "display": "$5.71",
+          "tone": "compounded"
+        }
+      ],
+      "narration": "Para tadalafil genérico, el mismo ingrediente activo de Cialis, la consulta de treinta y nueve dólares de Sesame más noventa tabletas de veinte miligramos en Cost Plus Drugs también suma cincuenta y cuatro dólares treinta y dos. Las clínicas todo incluido con genérico aprobado por la FDA empiezan en dos dólares veintisiete por dosis en Affinity Direct y dos dólares sesenta y tres en Wellorithm, mientras Hims ofrece tadalafil diario desde cuarenta dólares al mes."
+    },
+    {
+      "chapter": "Seguridad y receta médica en EE. UU.",
+      "kind": "stat",
+      "heading": "Cómo comprar legalmente en Estados Unidos",
+      "value": "Receta EE. UU.",
+      "label": "Todo sildenafil y tadalafil genuino en EE. UU. requiere receta de un médico con licencia",
+      "range": "Nunca los combines con nitratos; acepta HSA/FSA en varias clínicas",
+      "narration": "En Estados Unidos, tanto el sildenafil como el tadalafil requieren receta válida de un profesional de la salud con licencia. Nunca deben combinarse con medicamentos de nitratos para el corazón, y varias clínicas aceptan tarjetas HSA o FSA o entregan recibo detallado."
+    },
+    {
+      "chapter": "Comparativa completa en español",
+      "kind": "outro",
+      "url": "edmedprices.com/es/precios/sildenafil",
+      "lines": [
+        "Compara clínicas online y farmacias en español con precios actualizados.",
+        "Se requiere receta médica en EE. UU. Solo informativo, no es consejo médico."
+      ],
+      "narration": "Compara todas las clínicas online y farmacias en español en E D med prices punto com, diagonal e s, diagonal precios, diagonal sildenafil. Todo medicamento recetado requiere evaluación de un profesional con licencia en Estados Unidos."
+    }
+  ],
+  "youtube": {
+    "title": "Precio de Sildenafil y Tadalafil en EE. UU. (2027): $0.14 en Farmacia vs. Clínicas Online",
+    "shortsTitle": "Viagra y Cialis Genérico en EE. UU. (2027): ¿$0.14 o $58 por Dosis?",
+    "description": "Cuánto cuestan sildenafil (Viagra genérico) y tadalafil (Cialis genérico) sin seguro médico en Estados Unidos, verificados directamente en páginas oficiales en diciembre de 2026:\n\n- Farmacias en efectivo (con tu receta): Cost Plus Drugs desde ~$0.14/dosis en sildenafil (90x 25 mg, $7.52 + envío) y ~$0.17/dosis en tadalafil (90x 20 mg, $10.07 + envío), leído el 24 dic 2026.\n- Consulta online + farmacia: Sesame $39 + 90 tabletas en Cost Plus Drugs = $54.32 (~$0.60/tableta).\n- Clínicas online con receta incluida (genérico aprobado por la FDA): Affinity Direct ~$2.27/dosis ($136 cada 6 meses por 60 dosis, 17 dic), Helimeds ~$2.50/dosis sildenafil (excluye CA y AK, 22 dic), Wellorithm $2.63/dosis tadalafil ($237 cada 12 semanas por 90 dosis, 25 dic), HealthyMale ~$3.95/dosis (22 dic), Hims desde $22/mes (22 dic) y Ro desde $4/dosis (15 dic).\n- Referencia de marca original: Viagra en Costco ~$58.58/dosis (30x 25 mg, 22 dic); Cialis en Amazon Pharmacy ~$60.81/dosis (6x 20 mg, 22 dic).\n\nSe requiere receta de un profesional de la salud con licencia en Estados Unidos para todos los medicamentos recetados. Los medicamentos compuestos no están aprobados por la FDA. Contenido solo informativo, no constituye consejo médico.\n\n{chapters}\n\nComparativa completa en español:\n{link}",
+    "tags": [
+      "sildenafil precio estados unidos",
+      "tadalafil precio estados unidos",
+      "viagra generico precio sin seguro",
+      "cialis generico precio eeuu",
+      "clinicas online disfuncion erectil espanol",
+      "edmedprices"
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "daily-cialis-tadalafil-5mg-price-gap-2027",
+  "page": "/prices/daily-tadalafil",
+  "readOn": "2026-12-25",
+  "stamp": "Verified US cash prices, Dec 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Daily Cialis 5 mg cash prices in 2027",
+      "kind": "title",
+      "kicker": "2027 Monthly Cash Audit",
+      "title": "Daily Cialis (Tadalafil 5 mg): $4.24 to $69 a Month",
+      "sub": "Cash pharmacies vs. all-inclusive online clinics vs. $958/mo brand",
+      "narration": "What does daily generic Cialis, tadalafil two point five or five milligrams, really cost per month without insurance in twenty twenty-seven? We compared thirty US pharmacies and online clinics directly from their published price pages."
+    },
+    {
+      "chapter": "The monthly price gap",
+      "kind": "versus",
+      "heading": "Daily tadalafil: cash pharmacy vs. brand-name online",
+      "left": {
+        "value": "$4.24/mo",
+        "label": "Cost Plus Drugs (generic 2.5 mg)",
+        "note": "$7.48 for 90 tablets + shipping (read Dec 24, 2026; bring own Rx)",
+        "tone": "pharmacy"
+      },
+      "right": {
+        "value": "$958/mo",
+        "label": "Brand Daily Cialis online",
+        "note": "Hims published brand daily Cialis cash price (read Dec 22, 2026)",
+        "tone": "brand"
+      },
+      "narration": "With a prescription you already have, daily generic tadalafil two point five milligrams averages four dollars twenty-four per thirty days shipped from Cost Plus Drugs, read December twenty-fourth, twenty twenty-six. Amazon Pharmacy with Prime is thirteen dollars forty per thirty days. Meanwhile, brand-name daily Cialis runs up to nine hundred fifty-eight dollars a month online."
+    },
+    {
+      "chapter": "Rx-included online clinics (monthly)",
+      "kind": "bars",
+      "heading": "Daily tadalafil with online prescription included",
+      "caption": "Verified 30-day cash rate across US online clinics (Dec 2026)",
+      "unit": "USD per month",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Online visit + 90x 5 mg = $52.15 for 3 mo (Dec 24)",
+          "value": 17.38,
+          "display": "$17.38/mo",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic 5 mg, $136 / 6 mo (Dec 17)",
+          "value": 22.67,
+          "display": "$22.67/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims",
+          "note": "FDA generic daily, all 50 states (Dec 22)",
+          "value": 40.00,
+          "display": "$40/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "Helimeds",
+          "note": "FDA generic 5 mg, $135 / 3 mo, excl. CA/AK (Dec 22)",
+          "value": 45.00,
+          "display": "$45/mo",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthRX (compounded)",
+          "note": "Compounded 3-mo plan, not FDA-approved (Dec 22)",
+          "value": 56.00,
+          "display": "$56/mo",
+          "tone": "compounded"
+        },
+        {
+          "label": "VevaMD",
+          "note": "FDA generic 5 mg, excl. ND (Dec 24)",
+          "value": 69.00,
+          "display": "$69/mo",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "Need a prescription too? Pairing a thirty-nine dollar Sesame online visit with ninety five-milligram tablets at Cost Plus Drugs totals fifty-two dollars fifteen, about seventeen dollars thirty-eight per thirty days. Among all-inclusive FDA-approved generic clinics, Affinity Direct is twenty-two dollars sixty-seven a month billed at one hundred thirty-six dollars every six months, Hims starts at forty dollars a month nationwide, Helimeds is forty-five dollars a month on a three-month plan outside California and Alaska, HealthRX's compounded plan is fifty-six dollars a month, and VevaMD starts at sixty-nine dollars a month."
+    },
+    {
+      "chapter": "Cash pharmacy options if you have an Rx",
+      "kind": "bars",
+      "heading": "Daily tadalafil at cash pharmacies (bring your own Rx)",
+      "caption": "Estimated 30-day cash cost on published 90-day or 30-day packs (Dec 2026)",
+      "unit": "USD per 30 days",
+      "bars": [
+        {
+          "label": "Cost Plus Drugs",
+          "note": "90x 2.5 mg shipped ($7.48 + $5 shipping, Dec 24)",
+          "value": 4.24,
+          "display": "$4.24",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Amazon Pharmacy (Prime)",
+          "note": "Generic daily tadalafil with Prime (Dec 23)",
+          "value": 13.40,
+          "display": "$13.40",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "DiRx",
+          "note": "30x 5 mg + shipping & processing (Dec 22)",
+          "value": 14.00,
+          "display": "$14.00",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Costco Pharmacy",
+          "note": "Member Value Pricing (Dec 22)",
+          "value": 17.79,
+          "display": "$17.79",
+          "tone": "pharmacy"
+        }
+      ],
+      "narration": "If your doctor already wrote your prescription, cash pharmacies drop the monthly bill even further: Cost Plus Drugs averages four dollars twenty-four per thirty days with delivery on a ninety-day fill, Amazon Pharmacy with Prime is thirteen forty, DiRx is fourteen dollars with delivery, and Costco Member Value Pricing is seventeen seventy-nine."
+    },
+    {
+      "chapter": "FDA-approved daily uses",
+      "kind": "stat",
+      "heading": "FDA-approved once-daily tadalafil",
+      "value": "2.5 / 5 mg",
+      "label": "DailyMed label: approved for daily ED treatment and benign prostatic hyperplasia (BPH)",
+      "range": "Requires a licensed clinician review; never combine with nitrates",
+      "narration": "Daily tadalafil two point five and five milligrams are FDA-approved for erectile dysfunction, and the five milligram daily dose is also approved for urinary symptoms of benign prostatic hyperplasia. Always review your medications with a licensed clinician, especially blood pressure drugs and nitrates."
+    },
+    {
+      "chapter": "Compare all 30 daily tadalafil sellers",
+      "kind": "outro",
+      "url": "edmedprices.com/prices/daily-tadalafil",
+      "lines": [
+        "All 30 US clinics & pharmacies compared per month, with state exclusions.",
+        "Prescription required. Informational only, not medical advice."
+      ],
+      "narration": "See all thirty daily tadalafil clinics and pharmacies, including monthly versus multi-month totals, at E D med prices dot com, slash prices, slash daily dash tadalafil. A prescription from a licensed clinician is required."
+    }
+  ],
+  "youtube": {
+    "title": "Daily Cialis (Tadalafil 5 mg) Cost in 2027: $4.24 Pharmacy vs. $22.67-$69 Online Clinics",
+    "shortsTitle": "Daily Cialis 5 mg (2027): $4.24 vs $958 a Month?",
+    "description": "Verified monthly US cash prices for daily generic tadalafil (2.5 mg & 5 mg) without insurance, read directly from seller pages in December 2026:\n\n- Cash pharmacies (bring own Rx): Cost Plus Drugs ~$4.24/30 days (90x 2.5 mg shipped, Dec 24), Amazon Pharmacy ~$13.40/30 days with Prime (Dec 23), DiRx ~$14/30 days with delivery (Dec 22), Costco Member Value Pricing ~$17.79/30 days (Dec 22).\n- Online Rx visit + pharmacy: Sesame $39 online visit + 90x 5 mg at Cost Plus Drugs = $52.15 (~$17.38/30 days).\n- Rx-included online clinics: Affinity Direct $22.67/mo ($136/6 mo, FDA generic, Dec 17), Hims from $40/mo (FDA generic, Dec 22), Helimeds $45/mo ($135/3 mo, excl. CA/AK, Dec 22), HealthRX $56/mo (compounded 3-mo plan, Dec 22), VevaMD from $69/mo (FDA generic, excl. ND, Dec 24).\n- Brand daily Cialis reference: Hims $958/mo (Dec 22).\n\nA prescription from a licensed US clinician is required for all ED medications. Compounded medications are not FDA-approved. Informational only, not medical advice.\n\n{chapters}\n\nFull 30-seller monthly comparison:\n{link}",
+    "tags": [
+      "daily cialis cost 2027",
+      "tadalafil 5mg price per month",
+      "daily tadalafil online clinic cost",
+      "generic daily cialis without insurance",
+      "tadalafil 5mg cost plus drugs",
+      "edmedprices"
+    ]
+  }
+}

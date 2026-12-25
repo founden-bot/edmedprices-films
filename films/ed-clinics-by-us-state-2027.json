@@ -1,0 +1,121 @@
+{
+  "slug": "ed-clinics-by-us-state-2027",
+  "page": "/prices/states",
+  "readOn": "2026-12-25",
+  "stamp": "Verified 50-state rules, Dec 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Online ED clinics by US state in 2027",
+      "kind": "title",
+      "kicker": "All 50 US States + D.C.",
+      "title": "Which Online ED Clinics Skip Your State?",
+      "sub": "Published state exclusions, video-visit rules, and 50-state cash prices",
+      "narration": "Before you spend ten minutes filling out an online ED clinic intake form, check whether that clinic actually ships to your state or requires a live video call. Here are the published US state exclusions and lowest nationwide cash prices heading into twenty twenty-seven."
+    },
+    {
+      "chapter": "Published clinic exclusions by state",
+      "kind": "versus",
+      "heading": "Major state exclusions published on clinic sites",
+      "left": {
+        "value": "CA & AK",
+        "label": "Helimeds excluded states",
+        "note": "Helimeds does not serve California or Alaska; AR excludes Strut & ProvnRx",
+        "tone": "brand"
+      },
+      "right": {
+        "value": "ND (6)",
+        "label": "North Dakota clinic exclusions",
+        "note": "Ro, Reboost, BraveRX, BlueChew, MangoRx & VevaMD exclude ND (Dec 2026)",
+        "tone": "brand"
+      },
+      "narration": "Several well-known clinics skip specific states. Helimeds excludes California and Alaska. Strut Health and ProvnRx exclude Arkansas. And North Dakota has the most exclusions: Ro, Reboost, BraveRX, BlueChew, MangoRx, and VevaMD all exclude North Dakota on their published service lists."
+    },
+    {
+      "chapter": "States with video or interactive review rules",
+      "kind": "stat",
+      "heading": "Async questionnaire vs. video call states",
+      "value": "NY · NJ · RI",
+      "label": "Interactive clinician review or synchronous audio/video required for new ED prescriptions",
+      "range": "Reboost also notes a brief first-visit video call in KS, NM, and WV (Dec 2026)",
+      "narration": "Most US states allow an asynchronous online medical questionnaire for non-controlled ED pills like sildenafil and tadalafil. However, New York, New Jersey, and Rhode Island restrict static form-only prescribing and typically require interactive clinician review or brief audio or video. Reboost also notes a short first-visit video call in Kansas, New Mexico, and West Virginia."
+    },
+    {
+      "chapter": "Nationwide cash-pay clinics (Rx included)",
+      "kind": "bars",
+      "heading": "Broad US coverage clinics: generic ED cash prices",
+      "caption": "Verified US prices with prescription included (Dec 2026)",
+      "unit": "USD per dose",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "50-state online visit + 90x 100 mg = $54.32 (Dec 24)",
+          "value": 0.60,
+          "display": "$0.60",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic sildenafil/tadalafil, $136 / 6 mo (Dec 17)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Wellorithm",
+          "note": "FDA generic tadalafil, $237 / 12 wk for 90 doses (Dec 25)",
+          "value": 2.63,
+          "display": "$2.63",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims",
+          "note": "All 50 states + D.C. · FDA generic monthly (Dec 22)",
+          "value": 4.00,
+          "display": "$4.00",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthRX (compounded)",
+          "note": "Compounded 3-mo sildenafil plan (Dec 22)",
+          "value": 5.14,
+          "display": "$5.14",
+          "tone": "compounded"
+        }
+      ],
+      "narration": "If you live in an excluded state, broad-coverage options stay affordable. Sesame's fifty-state thirty-nine dollar online visit sent to Cost Plus Drugs averages sixty cents a tablet on ninety tablets. All-inclusive clinics like Affinity Direct start around two dollars twenty-seven a dose, Wellorithm is two sixty-three a dose for generic tadalafil, Hims serves all fifty states and D.C. starting from twenty-two dollars a month or four dollars a dose, and HealthRX's three-month compounded plan averages five fourteen a dose."
+    },
+    {
+      "chapter": "Local pharmacy pickup option",
+      "kind": "stat",
+      "heading": "Want same-day pickup in your state?",
+      "value": "$39 visit",
+      "label": "Sesame online ED visit sends e-Rx to Walmart, CVS, Walgreens, Costco or Cost Plus Drugs",
+      "range": "Available in all 50 states; HSA/FSA eligible (read Dec 2026)",
+      "narration": "Prefer to pick up generic sildenafil or tadalafil at your local pharmacy counter in your state? A thirty-nine dollar Sesame online visit can send your electronic prescription straight to Costco, CVS, Walgreens, Walmart, or mail-order Cost Plus Drugs."
+    },
+    {
+      "chapter": "Filter clinics by your US state",
+      "kind": "outro",
+      "url": "edmedprices.com/prices/states",
+      "lines": [
+        "Interactive 50-state + D.C. clinic filter with live verified prices.",
+        "Prescription required. Informational only, not medical advice."
+      ],
+      "narration": "Filter out excluded clinics for your state and check your local prescribing rules at E D med prices dot com, slash prices, slash states. A prescription from a licensed US clinician is required."
+    }
+  ],
+  "youtube": {
+    "title": "Online ED Clinics by US State (2027): State Exclusions, Video Rules & Cash Prices",
+    "shortsTitle": "Which Online ED Clinics Skip Your State? (CA, ND, AR, NY, NJ)",
+    "description": "Published US state exclusions, async vs. video prescribing rules, and verified cash prices across all 50 states and Washington, D.C. (read December 2026):\n\n- California & Alaska: Helimeds excludes CA and AK.\n- North Dakota: Ro, Reboost, BraveRX, BlueChew, MangoRx, and VevaMD exclude ND.\n- Arkansas: Strut Health and ProvnRx exclude AR.\n- Synchronous / interactive review states: NY, NJ, and RI restrict static questionnaire-only prescribing; Reboost requires a brief first-visit video call in KS, NM, and WV.\n- Broad-coverage cash-pay options: Sesame $39 50-state online visit (+ Cost Plus Drugs 90x 100 mg = $54.32 total, Dec 24), Affinity Direct ~$2.27/dose (Dec 17), Wellorithm $2.63/dose tadalafil (Dec 25), Hims all 50 states + D.C. from $22/mo (Dec 22), HealthRX ~$5.14/dose compounded 3-mo plan (Dec 22).\n\nA prescription from a licensed US clinician is required for all ED medications. Compounded medications are not FDA-approved. Informational only, not medical advice.\n\n{chapters}\n\nInteractive 50-state eligibility filter:\n{link}",
+    "tags": [
+      "online ed clinics by state",
+      "telehealth ed prescription california",
+      "online viagra prescription texas florida new york",
+      "ed clinic state exclusions north dakota",
+      "no video visit ed prescription",
+      "edmedprices"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-orpheus-en",
+  "scenes": [
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-0-014badd74a99.mp3",
+      "seconds": 17.664,
+      "text": "Before you spend ten minutes filling out an online ED clinic intake form, check whether that clinic actually ships to your state or requires a live video call. Here are the published US state exclusions and lowest nationwide cash prices heading into twenty twenty-seven."
+    },
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-1-09a4ad531404.mp3",
+      "seconds": 21.504,
+      "text": "Several well-known clinics skip specific states. Helimeds excludes California and Alaska. Strut Health and ProvnRx exclude Arkansas. And North Dakota has the most exclusions: Ro, Reboost, BraveRX, BlueChew, MangoRx, and VevaMD all exclude North Dakota on their published service lists."
+    },
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-2-c8efa5d33f66.mp3",
+      "seconds": 24.408,
+      "text": "Most US states allow an asynchronous online medical questionnaire for non-controlled ED pills like sildenafil and tadalafil. However, New York, New Jersey, and Rhode Island restrict static form-only prescribing and typically require interactive clinician review or brief audio or video. Reboost also notes a short first-visit video call in Kansas, New Mexico, and West Virginia."
+    },
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-3-31ecfabb62a7.mp3",
+      "seconds": 31.704,
+      "text": "If you live in an excluded state, broad-coverage options stay affordable. Sesame's fifty-state thirty-nine dollar online visit sent to Cost Plus Drugs averages sixty cents a tablet on ninety tablets. All-inclusive clinics like Affinity Direct start around two dollars twenty-seven a dose, Wellorithm is two sixty-three a dose for generic tadalafil, Hims serves all fifty states and D.C. starting from twenty-two dollars a month or four dollars a dose, and HealthRX's three-month compounded plan averages five fourteen a dose."
+    },
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-4-eb6005e2417f.mp3",
+      "seconds": 14.328,
+      "text": "Prefer to pick up generic sildenafil or tadalafil at your local pharmacy counter in your state? A thirty-nine dollar Sesame online visit can send your electronic prescription straight to Costco, CVS, Walgreens, Walmart, or mail-order Cost Plus Drugs."
+    },
+    {
+      "file": "films/ed-clinics-by-us-state-2027/scene-5-13deeea7eaf8.mp3",
+      "seconds": 14.136,
+      "text": "Filter out excluded clinics for your state and check your local prescribing rules at E D med prices dot com, slash prices, slash states. A prescription from a licensed US clinician is required."
+    }
+  ]
+}

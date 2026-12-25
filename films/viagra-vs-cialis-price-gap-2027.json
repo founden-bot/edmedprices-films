@@ -1,0 +1,158 @@
+{
+  "slug": "viagra-vs-cialis-price-gap-2027",
+  "page": "/compare/sildenafil-vs-tadalafil",
+  "readOn": "2026-12-25",
+  "stamp": "Verified US cash prices, Dec 2026",
+  "shorts": [1, 2, 3, 5],
+  "scenes": [
+    {
+      "chapter": "Generic Viagra vs. Generic Cialis in 2027",
+      "kind": "title",
+      "kicker": "2027 US Cash Price Gap",
+      "title": "Generic Viagra vs. Cialis: Real Cash Prices",
+      "sub": "From $0.14 at cash pharmacies to $2.27-$4 online — vs. $58-$60+ for brand",
+      "narration": "How much do generic Viagra and generic Cialis actually cost without insurance in the United States heading into twenty twenty-seven? Both are FDA-approved generics with the exact same active ingredients as brand Viagra and Cialis, yet cash prices span more than four hundred times between pharmacies, online clinics, and brand tablets."
+    },
+    {
+      "chapter": "Brand vs. generic cash price gap",
+      "kind": "versus",
+      "heading": "Same active ingredient, 96% to 99% cash price gap",
+      "left": {
+        "value": "$0.14",
+        "label": "Generic sildenafil (pharmacy)",
+        "note": "Cost Plus Drugs, 90x 25 mg with delivery (read Dec 24, 2026; bring own Rx)",
+        "tone": "pharmacy"
+      },
+      "right": {
+        "value": "$58.58",
+        "label": "Brand Viagra (Costco cash)",
+        "note": "30x 25 mg Member Value Pricing (read Dec 22, 2026); brand Cialis $60.81 at Amazon",
+        "tone": "brand"
+      },
+      "narration": "At cash pharmacies with a prescription you already have, generic sildenafil starts around fourteen cents a dose shipped from Cost Plus Drugs, read December twenty-fourth, twenty twenty-six, and generic tadalafil starts around seventeen cents a dose. By contrast, brand-name Viagra runs fifty-eight dollars fifty-eight a dose at Costco, and brand Cialis runs sixty dollars eighty-one a dose at Amazon Pharmacy."
+    },
+    {
+      "chapter": "Generic sildenafil online clinics (Rx included)",
+      "kind": "bars",
+      "heading": "FDA-approved generic sildenafil (Rx included)",
+      "caption": "Verified US cash prices per dose across online clinics and visit + pharmacy",
+      "unit": "USD per dose",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Online visit + 90x 100 mg fill = $54.32 total (Dec 24)",
+          "value": 0.60,
+          "display": "$0.60",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic 100 mg, $136 / 6 mo for 60 doses (Dec 17)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Helimeds",
+          "note": "FDA generic, excludes CA & AK (Dec 22)",
+          "value": 2.50,
+          "display": "$2.50",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthyMale",
+          "note": "FDA generic, 20 tablets $79 (Dec 22)",
+          "value": 3.95,
+          "display": "$3.95",
+          "tone": "clinic"
+        },
+        {
+          "label": "Hims / Ro",
+          "note": "FDA generic monthly plans (Dec 15-22)",
+          "value": 4.00,
+          "display": "$4.00",
+          "tone": "clinic"
+        }
+      ],
+      "narration": "If you need an online prescription for FDA-approved generic sildenafil, pairing a thirty-nine dollar Sesame visit with ninety one-hundred-milligram tablets from Cost Plus Drugs comes to fifty-four dollars thirty-two total, about sixty cents a tablet. Among all-inclusive online clinics, Affinity Direct averages two dollars twenty-seven a dose on a six-month plan, Helimeds is about two dollars fifty outside California and Alaska, HealthyMale is about three ninety-five, and monthly plans at Hims and Ro start at four dollars a dose."
+    },
+    {
+      "chapter": "Generic tadalafil online clinics (Rx included)",
+      "kind": "bars",
+      "heading": "FDA-approved generic tadalafil (as needed, Rx included)",
+      "caption": "Verified US cash prices per dose, read Dec 2026",
+      "unit": "USD per dose",
+      "bars": [
+        {
+          "label": "Sesame $39 + Cost Plus",
+          "note": "Online visit + 90x 20 mg fill = $54.32 total (Dec 24)",
+          "value": 0.60,
+          "display": "$0.60",
+          "tone": "pharmacy"
+        },
+        {
+          "label": "Affinity Direct",
+          "note": "FDA generic 20 mg, $136 / 6 mo for 60 doses (Dec 17)",
+          "value": 2.27,
+          "display": "$2.27",
+          "tone": "clinic"
+        },
+        {
+          "label": "Wellorithm",
+          "note": "FDA generic, $237 / 12 wk for 90 doses (Dec 25)",
+          "value": 2.63,
+          "display": "$2.63",
+          "tone": "clinic"
+        },
+        {
+          "label": "HealthRX (compounded)",
+          "note": "Compounded 3-month plan, not FDA-approved (Dec 22)",
+          "value": 5.71,
+          "display": "$5.71",
+          "tone": "compounded"
+        },
+        {
+          "label": "ProvnRx (compounded)",
+          "note": "Compounded ODT, not FDA-approved (Dec 22)",
+          "value": 6.00,
+          "display": "$6.00",
+          "tone": "compounded"
+        }
+      ],
+      "narration": "For as-needed generic tadalafil with an online prescription included, Sesame's thirty-nine dollar visit plus ninety twenty-milligram tablets at Cost Plus Drugs is also fifty-four dollars thirty-two total. All-inclusive FDA-approved generic clinics start at two dollars twenty-seven a dose at Affinity Direct and two dollars sixty-three a dose at Wellorithm on a twelve-week plan, while monthly plans at Hims start from twenty-four dollars a month."
+    },
+    {
+      "chapter": "Duration difference on FDA labels",
+      "kind": "stat",
+      "heading": "Key label difference: how long each lasts",
+      "value": "4h vs 36h",
+      "label": "FDA DailyMed labels: sildenafil acts for ~4 hours; tadalafil remains active up to 36 hours",
+      "range": "Both are contraindicated with nitrates — a licensed clinician reviews eligibility",
+      "narration": "On FDA labels, sildenafil typically works for about four hours and is taken before activity, while tadalafil stays active for up to thirty-six hours and also comes in a low daily dose. Both drugs are strictly contraindicated with nitrates, and only a licensed US clinician can decide whether either medication is safe for you."
+    },
+    {
+      "chapter": "Compare all clinics and pharmacies live",
+      "kind": "outro",
+      "url": "edmedprices.com/compare/sildenafil-vs-tadalafil",
+      "lines": [
+        "Every US clinic and cash pharmacy compared per dose and by state.",
+        "Prescription required. Informational only, not medical advice."
+      ],
+      "narration": "Compare every US clinic and cash pharmacy side by side at E D med prices dot com, slash compare, slash sildenafil dash vs dash tadalafil. A prescription from a licensed clinician is required for all ED medications."
+    }
+  ],
+  "youtube": {
+    "title": "Generic Viagra vs. Generic Cialis Prices (2027): $0.14 Pharmacy vs. $2.27-$4 Online Clinics",
+    "shortsTitle": "Generic Viagra vs Cialis (2027): $0.14 vs $58 a Pill?",
+    "description": "What US cash pharmacies and online clinics actually charge without insurance for generic sildenafil (Viagra) and generic tadalafil (Cialis), read directly from seller pages in December 2026:\n\n- Cash pharmacy (bring own Rx): Cost Plus Drugs from ~$0.14/dose sildenafil (90x 25 mg, $7.52 + shipping) and ~$0.17/dose tadalafil (90x 20 mg, $10.07 + shipping), read Dec 24, 2026.\n- Online visit + pharmacy: Sesame $39 online visit + 90 tablets at Cost Plus Drugs = $54.32 (~$0.60/tablet).\n- Rx-included FDA-approved generic clinics: Affinity Direct ~$2.27/dose ($136/6 mo for 60 doses, Dec 17), Helimeds ~$2.50/dose sildenafil (excludes CA/AK, Dec 22), Wellorithm $2.63/dose tadalafil ($237/12 wk for 90 doses, Dec 25), HealthyMale ~$3.95/dose sildenafil (Dec 22), Hims from $22-$24/mo (Dec 22), Ro from $4/dose sildenafil (Dec 15).\n- Brand-name reference: Costco brand Viagra ~$58.58/dose (30x 25 mg, Dec 22); Amazon Pharmacy brand Cialis ~$60.81/dose (6x 20 mg, Dec 22).\n\nA prescription from a licensed US clinician is required for all ED medications. Compounded medications are not FDA-approved. Informational only, not medical advice.\n\n{chapters}\n\nFull side-by-side comparison:\n{link}",
+    "tags": [
+      "generic viagra vs cialis cost 2027",
+      "sildenafil vs tadalafil price",
+      "cheapest sildenafil online",
+      "cheapest tadalafil online",
+      "generic viagra cash price",
+      "generic cialis cost without insurance",
+      "edmedprices"
+    ]
+  }
+}
