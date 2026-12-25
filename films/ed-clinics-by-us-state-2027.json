@@ -74,16 +74,9 @@
           "value": 4.00,
           "display": "$4.00",
           "tone": "clinic"
-        },
-        {
-          "label": "HealthRX (compounded)",
-          "note": "Compounded 3-mo sildenafil plan (Dec 22)",
-          "value": 5.14,
-          "display": "$5.14",
-          "tone": "compounded"
         }
       ],
-      "narration": "If you live in an excluded state, broad-coverage options stay affordable. Sesame's fifty-state thirty-nine dollar online visit sent to Cost Plus Drugs averages sixty cents a tablet on ninety tablets. All-inclusive clinics like Affinity Direct start around two dollars twenty-seven a dose, Wellorithm is two sixty-three a dose for generic tadalafil, Hims serves all fifty states and D.C. starting from twenty-two dollars a month or four dollars a dose, and HealthRX's three-month compounded plan averages five fourteen a dose."
+      "narration": "If you live in an excluded state, broad-coverage options stay affordable. Sesame's fifty-state thirty-nine dollar online visit sent to Cost Plus Drugs averages sixty cents a tablet on ninety tablets. All-inclusive clinics like Affinity Direct start around two dollars twenty-seven a dose, Wellorithm is two sixty-three a dose for generic tadalafil, and Hims serves all fifty states and D.C. starting from twenty-two dollars a month or four dollars a dose."
     },
     {
       "chapter": "Local pharmacy pickup option",

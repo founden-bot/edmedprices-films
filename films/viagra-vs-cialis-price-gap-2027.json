@@ -60,13 +60,6 @@
           "tone": "clinic"
         },
         {
-          "label": "HealthyMale",
-          "note": "FDA generic, 20 tablets $79 (Dec 22)",
-          "value": 3.95,
-          "display": "$3.95",
-          "tone": "clinic"
-        },
-        {
           "label": "Hims / Ro",
           "note": "FDA generic monthly plans (Dec 15-22)",
           "value": 4.00,
@@ -74,7 +67,7 @@
           "tone": "clinic"
         }
       ],
-      "narration": "If you need an online prescription for FDA-approved generic sildenafil, pairing a thirty-nine dollar Sesame visit with ninety one-hundred-milligram tablets from Cost Plus Drugs comes to fifty-four dollars thirty-two total, about sixty cents a tablet. Among all-inclusive online clinics, Affinity Direct averages two dollars twenty-seven a dose on a six-month plan, Helimeds is about two dollars fifty outside California and Alaska, HealthyMale is about three ninety-five, and monthly plans at Hims and Ro start at four dollars a dose."
+      "narration": "If you need an online prescription for FDA-approved generic sildenafil, pairing a thirty-nine dollar Sesame visit with ninety one-hundred-milligram tablets from Cost Plus Drugs comes to fifty-four dollars thirty-two total, about sixty cents a tablet. Among all-inclusive online clinics, Affinity Direct averages two dollars twenty-seven a dose on a six-month plan, Helimeds is about two dollars fifty outside California and Alaska, and monthly plans at Hims and Ro start at four dollars a dose."
     },
     {
       "chapter": "Generic tadalafil online clinics (Rx included)",
@@ -109,13 +102,6 @@
           "note": "Compounded 3-month plan, not FDA-approved (Dec 22)",
           "value": 5.71,
           "display": "$5.71",
-          "tone": "compounded"
-        },
-        {
-          "label": "ProvnRx (compounded)",
-          "note": "Compounded ODT, not FDA-approved (Dec 22)",
-          "value": 6.00,
-          "display": "$6.00",
           "tone": "compounded"
         }
       ],

@@ -61,13 +61,6 @@
           "tone": "clinic"
         },
         {
-          "label": "HealthyMale",
-          "note": "Genérico FDA, 20 tabletas por $79 (22 dic)",
-          "value": 3.95,
-          "display": "$3.95",
-          "tone": "clinic"
-        },
-        {
           "label": "Hims / Ro",
           "note": "Genérico FDA, planes mensuales (15-22 dic)",
           "value": 4.00,
@@ -75,7 +68,7 @@
           "tone": "clinic"
         }
       ],
-      "narration": "No tienes receta todavía? Una consulta online de treinta y nueve dólares en Sesame enviada a Cost Plus Drugs por noventa tabletas de cien miligramos suma cincuenta y cuatro dólares con treinta y dos centavos, unos sesenta centavos por tableta. En clínicas todo incluido aprobadas por la FDA, Affinity Direct promedia dos dólares veintisiete por dosis en plan semestral, Helimeds dos cincuenta fuera de California y Alaska, HealthyMale tres noventa y cinco, y los planes mensuales de Hims y Ro empiezan en cuatro dólares por dosis."
+      "narration": "No tienes receta todavía? Una consulta online de treinta y nueve dólares en Sesame enviada a Cost Plus Drugs por noventa tabletas de cien miligramos suma cincuenta y cuatro dólares con treinta y dos centavos, unos sesenta centavos por tableta. En clínicas todo incluido aprobadas por la FDA, Affinity Direct promedia dos dólares veintisiete por dosis en plan semestral, Helimeds dos cincuenta fuera de California y Alaska, y los planes mensuales de Hims y Ro empiezan en cuatro dólares por dosis."
     },
     {
       "chapter": "Tadalafil genérico (Cialis genérico) online",

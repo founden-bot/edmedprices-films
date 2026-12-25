@@ -60,28 +60,14 @@
           "tone": "clinic"
         },
         {
-          "label": "Helimeds",
-          "note": "FDA generic 5 mg, $135 / 3 mo, excl. CA/AK (Dec 22)",
-          "value": 45.00,
-          "display": "$45/mo",
-          "tone": "clinic"
-        },
-        {
           "label": "HealthRX (compounded)",
           "note": "Compounded 3-mo plan, not FDA-approved (Dec 22)",
           "value": 56.00,
           "display": "$56/mo",
           "tone": "compounded"
-        },
-        {
-          "label": "VevaMD",
-          "note": "FDA generic 5 mg, excl. ND (Dec 24)",
-          "value": 69.00,
-          "display": "$69/mo",
-          "tone": "clinic"
         }
       ],
-      "narration": "Need a prescription too? Pairing a thirty-nine dollar Sesame online visit with ninety five-milligram tablets at Cost Plus Drugs totals fifty-two dollars fifteen, about seventeen dollars thirty-eight per thirty days. Among all-inclusive FDA-approved generic clinics, Affinity Direct is twenty-two dollars sixty-seven a month billed at one hundred thirty-six dollars every six months, Hims starts at forty dollars a month nationwide, Helimeds is forty-five dollars a month on a three-month plan outside California and Alaska, HealthRX's compounded plan is fifty-six dollars a month, and VevaMD starts at sixty-nine dollars a month."
+      "narration": "Need a prescription too? Pairing a thirty-nine dollar Sesame online visit with ninety five-milligram tablets at Cost Plus Drugs totals fifty-two dollars fifteen, about seventeen dollars thirty-eight per thirty days. Among all-inclusive online clinics, Affinity Direct is twenty-two dollars sixty-seven a month billed at one hundred thirty-six dollars every six months, Hims starts at forty dollars a month nationwide for FDA-approved generic daily tadalafil, and HealthRX's three-month compounded plan is fifty-six dollars a month."
     },
     {
       "chapter": "Cash pharmacy options if you have an Rx",
